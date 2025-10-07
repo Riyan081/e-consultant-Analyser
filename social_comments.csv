@@ -1,0 +1,11 @@
+text,platform,sentiment_hint
+"Just tried the new coffee shop downtown - amazing latte art! ☕","instagram","positive"
+"Traffic is terrible today. Road construction everywhere 😤","twitter","negative"
+"Beautiful sunset at the beach tonight 🌅 Perfect evening","facebook","positive"
+"Movie was okay, not as good as expected but worth watching","reddit","neutral"
+"Best pizza in town! Highly recommend the margherita 🍕","yelp","positive"
+"Gym was too crowded this morning, couldn't finish my workout","twitter","negative"
+"New book arrived today! Can't wait to start reading 📚","instagram","positive"
+"Weather app was wrong again, got caught in the rain ☔","twitter","negative"
+"Happy birthday to my best friend! 🎂 Time to celebrate","facebook","positive"
+"Concert was absolutely incredible! Best night ever 🎵","instagram","positive"

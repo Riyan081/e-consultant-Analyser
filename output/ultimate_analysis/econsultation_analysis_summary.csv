@@ -1,0 +1,13 @@
+id,text_preview,length,sentiment,confidence,vader_compound,textblob_polarity
+0,Absolutely love this product! Best purchase I've made all year,62,positive,1.0,0.8746,0.8125
+1,Delivery was slow but the product quality is amazing,52,positive,1.0,0.7351,0.15000000000000002
+2,Not worth the money. Poor quality and overpriced,48,negative,1.0,-0.5812,-0.275
+3,Great customer service and fast shipping,40,positive,1.0,0.6249,0.5
+4,The product broke after just one week of use,44,negative,0.927,-0.4215,0.0
+5,Decent product but could be improved,36,positive,1.0,0.631,0.16666666666666666
+6,Outstanding quality and excellent value for money,49,positive,1.0,0.8779,0.75
+7,Packaging was damaged but product was fine,42,neutral,0.515,0.0644,0.4166666666666667
+8,Would definitely recommend this to friends,42,positive,0.947,0.8074,0.0
+9,Instructions were unclear and confusing,39,negative,1.0,-0.4404,-0.3
+10,Perfect for my needs and works as expected,42,positive,1.0,0.5719,0.45
+11,Customer support was very helpful and responsive,48,positive,1.0,0.8204,0.2

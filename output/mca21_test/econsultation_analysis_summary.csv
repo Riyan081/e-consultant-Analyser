@@ -1,0 +1,31 @@
+id,text_preview,length,sentiment,confidence,vader_compound,textblob_polarity
+0,"The proposed amendments to the compliance framework are comprehensive and well-thought-out. However,",243,negative,0.573,0.1027,-0.1378787878787879
+1,I strongly support this amendment as it provides much-needed clarity on data protection requirements,197,positive,1.0,0.8957,0.12083333333333333
+2,The financial impact of these changes has not been adequately assessed. The cost burden on SMEs coul,180,negative,1.0,-0.7665,-0.12500000000000003
+3,Excellent initiative! This modernization of the regulatory framework is long overdue. The digital-fi,172,positive,1.0,0.2714,0.475
+4,"While I appreciate the intent behind these amendments, the proposed penalty structure seems dispropo",177,positive,0.781,-0.0772,0.275
+5,The consultation period has been insufficient. Such major regulatory changes require extensive indus,156,neutral,1.0,0.0,-0.0475
+6,I commend the government for taking stakeholder feedback seriously. The revised draft addresses most,157,positive,0.842,0.296,0.05555555555555556
+7,The new reporting requirements are overly complex and will create significant administrative burden.,160,positive,0.819,0.3182,0.07045454545454545
+8,This regulation strikes the right balance between necessary oversight and business flexibility. The ,142,positive,1.0,0.4927,0.36190476190476195
+9,The proposed changes to section 12.3 regarding data retention are unclear. We need more specific gui,157,negative,0.517,-0.25,0.2333333333333333
+10,"As a legal practitioner, I find the amendment comprehensive but the language in clause 15(b) is ambi",171,positive,0.74,0.1901,0.06666666666666667
+11,The cost-benefit analysis appears flawed. The estimated compliance costs are significantly underesti,140,negative,0.939,-0.6369,-0.041666666666666664
+12,We support the overall direction but request reconsideration of the mandatory training requirements.,181,positive,1.0,0.5423,0.125
+13,"The digital transformation aspects are commendable. However, the cybersecurity requirements need to ",158,positive,0.556,0.0,0.125
+14,This regulation will level the playing field for all market participants. The standardized approach ,149,positive,1.0,0.2023,0.25
+15,The implementation timeline conflicts with our financial year-end reporting. Please consider extendi,143,positive,0.808,0.4215,0.09999999999999999
+16,"While supportive of the goals, the proposed audit frequency is excessive. Annual audits would be mor",153,positive,1.0,0.296,0.2375
+17,The exemption criteria for small entities are well-crafted and recognize the different capacity leve,158,positive,0.743,0.3612,-0.125
+18,The penalty provisions lack proportionality. First-time offenders should receive warnings rather tha,132,negative,0.894,-0.8402,0.0
+19,I appreciate the efforts to modernize but the proposed system lacks interoperability with existing p,162,positive,1.0,0.7311,0.375
+20,The regulatory impact assessment understates the operational challenges. Implementation will require,163,positive,0.732,0.2732,0.0
+21,Excellent work on addressing environmental considerations. The sustainability reporting requirements,147,positive,1.0,0.836,0.6666666666666666
+22,The proposed changes to dispute resolution mechanisms are problematic. The current arbitration proce,146,negative,0.946,-0.5423,0.03125
+23,We need clearer guidance on the grandfathering provisions. Existing contracts signed before the effe,156,positive,1.0,0.5849,0.36818181818181817
+24,The training and certification requirements are reasonable and will help raise industry standards. T,162,positive,1.0,0.7425,0.2
+25,Cost implications for technology upgrades are significant. Consider providing tax incentives or subs,160,positive,1.0,0.7003,0.1875
+26,The consultation process has been thorough and transparent. Most of our industry concerns have been ,132,positive,0.833,0.0,0.5
+27,"The proposed monitoring and evaluation framework is comprehensive. However, the reporting burden on ",137,negative,1.0,-0.2263,-0.25
+28,Risk-based approach to enforcement is commendable. This will allow regulatory resources to be focuse,129,positive,1.0,0.5423,0.5
+29,The international alignment aspects are excellent. This will help our companies compete more effecti,123,positive,1.0,0.8622,0.375

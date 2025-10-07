@@ -1,0 +1,972 @@
+{
+  "total_comments": 12,
+  "analysis_timestamp": "2025-10-07T00:42:44.935600",
+  "sentiment_analysis": {
+    "individual_results": [
+      {
+        "text": "Absolutely love this product! Best purchase I've made all year",
+        "length": 62,
+        "vader": {
+          "positive": 0.529,
+          "negative": 0.0,
+          "neutral": 0.471,
+          "compound": 0.8746
+        },
+        "textblob": {
+          "polarity": 0.8125,
+          "subjectivity": 0.44999999999999996,
+          "sentiment": "positive",
+          "confidence": 0.8125
+        },
+        "transformer": {
+          "label": "positive",
+          "confidence": 0.9882417321205139,
+          "all_scores": {
+            "negative": 0.00445908447727561,
+            "neutral": 0.00729916850104928,
+            "positive": 0.9882417321205139
+          }
+        },
+        "ensemble": {
+          "sentiment": "positive",
+          "confidence": 1.0,
+          "vote_distribution": {
+            "positive": 1.0,
+            "negative": 0,
+            "neutral": 0
+          }
+        },
+        "id": 0
+      },
+      {
+        "text": "Delivery was slow but the product quality is amazing",
+        "length": 52,
+        "vader": {
+          "positive": 0.394,
+          "negative": 0.0,
+          "neutral": 0.606,
+          "compound": 0.7351
+        },
+        "textblob": {
+          "polarity": 0.15000000000000002,
+          "subjectivity": 0.65,
+          "sentiment": "positive",
+          "confidence": 0.15000000000000002
+        },
+        "transformer": {
+          "label": "positive",
+          "confidence": 0.9521479606628418,
+          "all_scores": {
+            "negative": 0.011305958032608032,
+            "neutral": 0.03654608502984047,
+            "positive": 0.9521479606628418
+          }
+        },
+        "ensemble": {
+          "sentiment": "positive",
+          "confidence": 1.0,
+          "vote_distribution": {
+            "positive": 1.0,
+            "negative": 0,
+            "neutral": 0
+          }
+        },
+        "id": 1
+      },
+      {
+        "text": "Not worth the money. Poor quality and overpriced",
+        "length": 48,
+        "vader": {
+          "positive": 0.0,
+          "negative": 0.443,
+          "neutral": 0.557,
+          "compound": -0.5812
+        },
+        "textblob": {
+          "polarity": -0.275,
+          "subjectivity": 0.35,
+          "sentiment": "negative",
+          "confidence": 0.275
+        },
+        "transformer": {
+          "label": "negative",
+          "confidence": 0.9071255326271057,
+          "all_scores": {
+            "negative": 0.9071255326271057,
+            "neutral": 0.08108262717723846,
+            "positive": 0.011791900731623173
+          }
+        },
+        "ensemble": {
+          "sentiment": "negative",
+          "confidence": 1.0,
+          "vote_distribution": {
+            "positive": 0,
+            "negative": 1.0,
+            "neutral": 0
+          }
+        },
+        "id": 2
+      },
+      {
+        "text": "Great customer service and fast shipping",
+        "length": 40,
+        "vader": {
+          "positive": 0.451,
+          "negative": 0.0,
+          "neutral": 0.549,
+          "compound": 0.6249
+        },
+        "textblob": {
+          "polarity": 0.5,
+          "subjectivity": 0.675,
+          "sentiment": "positive",
+          "confidence": 0.5
+        },
+        "transformer": {
+          "label": "positive",
+          "confidence": 0.9547755122184753,
+          "all_scores": {
+            "negative": 0.011712000705301762,
+            "neutral": 0.03351252153515816,
+            "positive": 0.9547755122184753
+          }
+        },
+        "ensemble": {
+          "sentiment": "positive",
+          "confidence": 1.0,
+          "vote_distribution": {
+            "positive": 1.0,
+            "negative": 0,
+            "neutral": 0
+          }
+        },
+        "id": 3
+      },
+      {
+        "text": "The product broke after just one week of use",
+        "length": 44,
+        "vader": {
+          "positive": 0.0,
+          "negative": 0.259,
+          "neutral": 0.741,
+          "compound": -0.4215
+        },
+        "textblob": {
+          "polarity": 0.0,
+          "subjectivity": 0.0,
+          "sentiment": "neutral",
+          "confidence": 0.0
+        },
+        "transformer": {
+          "label": "negative",
+          "confidence": 0.8411986827850342,
+          "all_scores": {
+            "negative": 0.8411986827850342,
+            "neutral": 0.14619995653629303,
+            "positive": 0.012601468712091446
+          }
+        },
+        "ensemble": {
+          "sentiment": "negative",
+          "confidence": 0.927,
+          "vote_distribution": {
+            "positive": 0,
+            "negative": 0.927,
+            "neutral": 0.073
+          }
+        },
+        "id": 4
+      },
+      {
+        "text": "Decent product but could be improved",
+        "length": 36,
+        "vader": {
+          "positive": 0.454,
+          "negative": 0.0,
+          "neutral": 0.546,
+          "compound": 0.631
+        },
+        "textblob": {
+          "polarity": 0.16666666666666666,
+          "subjectivity": 0.6666666666666666,
+          "sentiment": "positive",
+          "confidence": 0.16666666666666666
+        },
+        "transformer": {
+          "label": "positive",
+          "confidence": 0.3713212311267853,
+          "all_scores": {
+            "negative": 0.29248130321502686,
+            "neutral": 0.3361974358558655,
+            "positive": 0.3713212311267853
+          }
+        },
+        "ensemble": {
+          "sentiment": "positive",
+          "confidence": 1.0,
+          "vote_distribution": {
+            "positive": 1.0,
+            "negative": 0,
+            "neutral": 0
+          }
+        },
+        "id": 5
+      },
+      {
+        "text": "Outstanding quality and excellent value for money",
+        "length": 49,
+        "vader": {
+          "positive": 0.716,
+          "negative": 0.0,
+          "neutral": 0.284,
+          "compound": 0.8779
+        },
+        "textblob": {
+          "polarity": 0.75,
+          "subjectivity": 0.9375,
+          "sentiment": "positive",
+          "confidence": 0.75
+        },
+        "transformer": {
+          "label": "positive",
+          "confidence": 0.9552679061889648,
+          "all_scores": {
+            "negative": 0.011419972404837608,
+            "neutral": 0.0333121232688427,
+            "positive": 0.9552679061889648
+          }
+        },
+        "ensemble": {
+          "sentiment": "positive",
+          "confidence": 1.0,
+          "vote_distribution": {
+            "positive": 1.0,
+            "negative": 0,
+            "neutral": 0
+          }
+        },
+        "id": 6
+      },
+      {
+        "text": "Packaging was damaged but product was fine",
+        "length": 42,
+        "vader": {
+          "positive": 0.24,
+          "negative": 0.213,
+          "neutral": 0.546,
+          "compound": 0.0644
+        },
+        "textblob": {
+          "polarity": 0.4166666666666667,
+          "subjectivity": 0.5,
+          "sentiment": "positive",
+          "confidence": 0.4166666666666667
+        },
+        "transformer": {
+          "label": "neutral",
+          "confidence": 0.5105909109115601,
+          "all_scores": {
+            "negative": 0.3482324481010437,
+            "neutral": 0.5105909109115601,
+            "positive": 0.14117665588855743
+          }
+        },
+        "ensemble": {
+          "sentiment": "neutral",
+          "confidence": 0.515,
+          "vote_distribution": {
+            "positive": 0.485,
+            "negative": 0,
+            "neutral": 0.515
+          }
+        },
+        "id": 7
+      },
+      {
+        "text": "Would definitely recommend this to friends",
+        "length": 42,
+        "vader": {
+          "positive": 0.735,
+          "negative": 0.0,
+          "neutral": 0.265,
+          "compound": 0.8074
+        },
+        "textblob": {
+          "polarity": 0.0,
+          "subjectivity": 0.5,
+          "sentiment": "neutral",
+          "confidence": 0.0
+        },
+        "transformer": {
+          "label": "positive",
+          "confidence": 0.9787054657936096,
+          "all_scores": {
+            "negative": 0.0034020489547401667,
+            "neutral": 0.01789250038564205,
+            "positive": 0.9787054657936096
+          }
+        },
+        "ensemble": {
+          "sentiment": "positive",
+          "confidence": 0.947,
+          "vote_distribution": {
+            "positive": 0.947,
+            "negative": 0,
+            "neutral": 0.053
+          }
+        },
+        "id": 8
+      },
+      {
+        "text": "Instructions were unclear and confusing",
+        "length": 39,
+        "vader": {
+          "positive": 0.0,
+          "negative": 0.565,
+          "neutral": 0.435,
+          "compound": -0.4404
+        },
+        "textblob": {
+          "polarity": -0.3,
+          "subjectivity": 0.4,
+          "sentiment": "negative",
+          "confidence": 0.3
+        },
+        "transformer": {
+          "label": "negative",
+          "confidence": 0.66539466381073,
+          "all_scores": {
+            "negative": 0.66539466381073,
+            "neutral": 0.31812435388565063,
+            "positive": 0.016480952501296997
+          }
+        },
+        "ensemble": {
+          "sentiment": "negative",
+          "confidence": 1.0,
+          "vote_distribution": {
+            "positive": 0,
+            "negative": 1.0,
+            "neutral": 0
+          }
+        },
+        "id": 9
+      },
+      {
+        "text": "Perfect for my needs and works as expected",
+        "length": 42,
+        "vader": {
+          "positive": 0.346,
+          "negative": 0.0,
+          "neutral": 0.654,
+          "compound": 0.5719
+        },
+        "textblob": {
+          "polarity": 0.45,
+          "subjectivity": 0.7,
+          "sentiment": "positive",
+          "confidence": 0.45
+        },
+        "transformer": {
+          "label": "positive",
+          "confidence": 0.9090086221694946,
+          "all_scores": {
+            "negative": 0.008453206159174442,
+            "neutral": 0.08253812789916992,
+            "positive": 0.9090086221694946
+          }
+        },
+        "ensemble": {
+          "sentiment": "positive",
+          "confidence": 1.0,
+          "vote_distribution": {
+            "positive": 1.0,
+            "negative": 0,
+            "neutral": 0
+          }
+        },
+        "id": 10
+      },
+      {
+        "text": "Customer support was very helpful and responsive",
+        "length": 48,
+        "vader": {
+          "positive": 0.681,
+          "negative": 0.0,
+          "neutral": 0.319,
+          "compound": 0.8204
+        },
+        "textblob": {
+          "polarity": 0.2,
+          "subjectivity": 0.3,
+          "sentiment": "positive",
+          "confidence": 0.2
+        },
+        "transformer": {
+          "label": "positive",
+          "confidence": 0.9696397185325623,
+          "all_scores": {
+            "negative": 0.007464244496077299,
+            "neutral": 0.022896045818924904,
+            "positive": 0.9696397185325623
+          }
+        },
+        "ensemble": {
+          "sentiment": "positive",
+          "confidence": 1.0,
+          "vote_distribution": {
+            "positive": 1.0,
+            "negative": 0,
+            "neutral": 0
+          }
+        },
+        "id": 11
+      }
+    ],
+    "overall_statistics": {
+      "total_comments": 12,
+      "average_length": 45.333333333333336,
+      "sentiment_distribution": {
+        "vader": {
+          "negative": {
+            "count": 3,
+            "percentage": 25.0
+          },
+          "positive": {
+            "count": 9,
+            "percentage": 75.0
+          }
+        },
+        "textblob": {
+          "negative": {
+            "count": 2,
+            "percentage": 16.67
+          },
+          "neutral": {
+            "count": 2,
+            "percentage": 16.67
+          },
+          "positive": {
+            "count": 8,
+            "percentage": 66.67
+          }
+        },
+        "transformer": {
+          "negative": {
+            "count": 3,
+            "percentage": 25.0
+          },
+          "neutral": {
+            "count": 1,
+            "percentage": 8.33
+          },
+          "positive": {
+            "count": 8,
+            "percentage": 66.67
+          }
+        },
+        "ensemble": {
+          "negative": {
+            "count": 3,
+            "percentage": 25.0
+          },
+          "neutral": {
+            "count": 1,
+            "percentage": 8.33
+          },
+          "positive": {
+            "count": 8,
+            "percentage": 66.67
+          }
+        }
+      }
+    }
+  },
+  "summarization": {
+    "individual_summaries": [
+      {
+        "original_length": 62,
+        "extractive_summary": "Absolutely love this product! Best purchase Ive made all year",
+        "abstractive_summary": "Absolutely love this product! Best purchase Ive made all year",
+        "key_sentences": [
+          "Absolutely love this product!",
+          "Best purchase Ive made all year"
+        ],
+        "compression_ratio": 0.984,
+        "id": 0,
+        "original_text": "Absolutely love this product! Best purchase I've made all year"
+      },
+      {
+        "original_length": 52,
+        "extractive_summary": "Delivery was slow but the product quality is amazing",
+        "abstractive_summary": "Delivery was slow but the product quality is amazing",
+        "key_sentences": [
+          "Delivery was slow but the product quality is amazing"
+        ],
+        "compression_ratio": 1.0,
+        "id": 1,
+        "original_text": "Delivery was slow but the product quality is amazing"
+      },
+      {
+        "original_length": 48,
+        "extractive_summary": "Not worth the money. Poor quality and overpriced",
+        "abstractive_summary": "Not worth the money. Poor quality and overpriced",
+        "key_sentences": [
+          "Not worth the money. Poor quality and overpriced"
+        ],
+        "compression_ratio": 1.0,
+        "id": 2,
+        "original_text": "Not worth the money. Poor quality and overpriced"
+      },
+      {
+        "original_length": 40,
+        "extractive_summary": "Great customer service and fast shipping",
+        "abstractive_summary": "Great customer service and fast shipping",
+        "key_sentences": [
+          "Great customer service and fast shipping"
+        ],
+        "compression_ratio": 1.0,
+        "id": 3,
+        "original_text": "Great customer service and fast shipping"
+      },
+      {
+        "original_length": 44,
+        "extractive_summary": "The product broke after just one week of use",
+        "abstractive_summary": "The product broke after just one week of use",
+        "key_sentences": [
+          "The product broke after just one week of use"
+        ],
+        "compression_ratio": 1.0,
+        "id": 4,
+        "original_text": "The product broke after just one week of use"
+      },
+      {
+        "original_length": 36,
+        "extractive_summary": "Decent product but could be improved",
+        "abstractive_summary": "Decent product but could be improved",
+        "key_sentences": [
+          "Decent product but could be improved"
+        ],
+        "compression_ratio": 1.0,
+        "id": 5,
+        "original_text": "Decent product but could be improved"
+      },
+      {
+        "original_length": 49,
+        "extractive_summary": "Outstanding quality and excellent value for money",
+        "abstractive_summary": "Outstanding quality and excellent value for money",
+        "key_sentences": [
+          "Outstanding quality and excellent value for money"
+        ],
+        "compression_ratio": 1.0,
+        "id": 6,
+        "original_text": "Outstanding quality and excellent value for money"
+      },
+      {
+        "original_length": 42,
+        "extractive_summary": "Packaging was damaged but product was fine",
+        "abstractive_summary": "Packaging was damaged but product was fine",
+        "key_sentences": [
+          "Packaging was damaged but product was fine"
+        ],
+        "compression_ratio": 1.0,
+        "id": 7,
+        "original_text": "Packaging was damaged but product was fine"
+      },
+      {
+        "original_length": 42,
+        "extractive_summary": "Would definitely recommend this to friends",
+        "abstractive_summary": "Would definitely recommend this to friends",
+        "key_sentences": [
+          "Would definitely recommend this to friends"
+        ],
+        "compression_ratio": 1.0,
+        "id": 8,
+        "original_text": "Would definitely recommend this to friends"
+      },
+      {
+        "original_length": 39,
+        "extractive_summary": "Instructions were unclear and confusing",
+        "abstractive_summary": "Instructions were unclear and confusing",
+        "key_sentences": [
+          "Instructions were unclear and confusing"
+        ],
+        "compression_ratio": 1.0,
+        "id": 9,
+        "original_text": "Instructions were unclear and confusing"
+      },
+      {
+        "original_length": 42,
+        "extractive_summary": "Perfect for my needs and works as expected",
+        "abstractive_summary": "Perfect for my needs and works as expected",
+        "key_sentences": [
+          "Perfect for my needs and works as expected"
+        ],
+        "compression_ratio": 1.0,
+        "id": 10,
+        "original_text": "Perfect for my needs and works as expected"
+      },
+      {
+        "original_length": 48,
+        "extractive_summary": "Customer support was very helpful and responsive",
+        "abstractive_summary": "Customer support was very helpful and responsive",
+        "key_sentences": [
+          "Customer support was very helpful and responsive"
+        ],
+        "compression_ratio": 1.0,
+        "id": 11,
+        "original_text": "Customer support was very helpful and responsive"
+      }
+    ],
+    "overall_summary": {
+      "overall_summary": "Absolutely love this product! Best purchase Ive made all year Delivery was slow but the product quality is amazing Not worth the money. Poor quality and overpriced Great customer service and fast shipping The product broke after just one week of use Decent product but could be improved Outstanding quality and excellent value for money Packaging was damaged but product was fine Would definitely recommend this to friends Instructions were unclear and confusing Perfect for my needs and works as expected Customer support was very helpful and responsive",
+      "key_themes": [
+        {
+          "theme": "product",
+          "frequency": 5
+        },
+        {
+          "theme": "quality",
+          "frequency": 3
+        },
+        {
+          "theme": "money",
+          "frequency": 2
+        },
+        {
+          "theme": "customer",
+          "frequency": 2
+        },
+        {
+          "theme": "absolutely",
+          "frequency": 1
+        },
+        {
+          "theme": "love",
+          "frequency": 1
+        },
+        {
+          "theme": "best",
+          "frequency": 1
+        },
+        {
+          "theme": "purchase",
+          "frequency": 1
+        },
+        {
+          "theme": "made",
+          "frequency": 1
+        },
+        {
+          "theme": "year",
+          "frequency": 1
+        }
+      ],
+      "most_common_concerns": [
+        "Delivery was slow but the product quality is amazing",
+        "Packaging was damaged but product was fine",
+        "The product broke after just one week of use",
+        "Outstanding quality and excellent value for money",
+        "Decent product but could be improved"
+      ],
+      "statistics": {
+        "total_comments": 12,
+        "total_characters": 554,
+        "average_comment_length": 45.33,
+        "summary_compression_ratio": 1.0
+      }
+    }
+  },
+  "visualizations": {
+    "wordcloud_files": {
+      "basic_wordcloud": "output\\ultimate_analysis\\wordcloud_econsultation_analysis_-_overall.png",
+      "frequency_chart": "output\\ultimate_analysis\\frequency_chart_econsultation_analysis_-_top_keywords.png",
+      "sentiment_wordcloud_0": "output\\ultimate_analysis\\wordcloud_econsultation_analysis_-_sentiment_-_positive.png",
+      "sentiment_wordcloud_1": "output\\ultimate_analysis\\wordcloud_econsultation_analysis_-_sentiment_-_negative.png",
+      "sentiment_wordcloud_2": "output\\ultimate_analysis\\wordcloud_econsultation_analysis_-_sentiment_-_neutral.png",
+      "sentiment_frequency_chart": "output\\ultimate_analysis\\sentiment_frequency_econsultation_analysis_-_keywords_by_sentiment.png"
+    },
+    "word_statistics": {
+      "total_words": 51,
+      "unique_words": 43,
+      "average_word_length": 6.84,
+      "most_common_words": [
+        [
+          "product",
+          5
+        ],
+        [
+          "quality",
+          3
+        ],
+        [
+          "money",
+          2
+        ],
+        [
+          "customer",
+          2
+        ],
+        [
+          "absolutely",
+          1
+        ],
+        [
+          "love",
+          1
+        ],
+        [
+          "best",
+          1
+        ],
+        [
+          "purchase",
+          1
+        ],
+        [
+          "made",
+          1
+        ],
+        [
+          "year",
+          1
+        ]
+      ],
+      "frequency_distribution": {
+        "5": 1,
+        "3": 1,
+        "2": 2,
+        "1": 39
+      },
+      "vocabulary_richness": 0.843
+    }
+  },
+  "category_analysis": {
+    "general": {
+      "comment_count": 12,
+      "sentiment_statistics": {
+        "total_comments": 12,
+        "average_length": 45.333333333333336,
+        "sentiment_distribution": {
+          "vader": {
+            "negative": {
+              "count": 3,
+              "percentage": 25.0
+            },
+            "positive": {
+              "count": 9,
+              "percentage": 75.0
+            }
+          },
+          "textblob": {
+            "negative": {
+              "count": 2,
+              "percentage": 16.67
+            },
+            "neutral": {
+              "count": 2,
+              "percentage": 16.67
+            },
+            "positive": {
+              "count": 8,
+              "percentage": 66.67
+            }
+          },
+          "transformer": {
+            "negative": {
+              "count": 3,
+              "percentage": 25.0
+            },
+            "neutral": {
+              "count": 1,
+              "percentage": 8.33
+            },
+            "positive": {
+              "count": 8,
+              "percentage": 66.67
+            }
+          },
+          "ensemble": {
+            "negative": {
+              "count": 3,
+              "percentage": 25.0
+            },
+            "neutral": {
+              "count": 1,
+              "percentage": 8.33
+            },
+            "positive": {
+              "count": 8,
+              "percentage": 66.67
+            }
+          }
+        }
+      },
+      "summary": {
+        "overall_summary": "Absolutely love this product! Best purchase Ive made all year Delivery was slow but the product quality is amazing Not worth the money. Poor quality and overpriced Great customer service and fast shipping The product broke after just one week of use Decent product but could be improved Outstanding quality and excellent value for money Packaging was damaged but product was fine Would definitely recommend this to friends Instructions were unclear and confusing Perfect for my needs and works as expected Customer support was very helpful and responsive",
+        "key_themes": [
+          {
+            "theme": "product",
+            "frequency": 5
+          },
+          {
+            "theme": "quality",
+            "frequency": 3
+          },
+          {
+            "theme": "money",
+            "frequency": 2
+          },
+          {
+            "theme": "customer",
+            "frequency": 2
+          },
+          {
+            "theme": "absolutely",
+            "frequency": 1
+          },
+          {
+            "theme": "love",
+            "frequency": 1
+          },
+          {
+            "theme": "best",
+            "frequency": 1
+          },
+          {
+            "theme": "purchase",
+            "frequency": 1
+          },
+          {
+            "theme": "made",
+            "frequency": 1
+          },
+          {
+            "theme": "year",
+            "frequency": 1
+          }
+        ],
+        "most_common_concerns": [
+          "Delivery was slow but the product quality is amazing",
+          "Packaging was damaged but product was fine",
+          "The product broke after just one week of use",
+          "Outstanding quality and excellent value for money",
+          "Decent product but could be improved"
+        ],
+        "statistics": {
+          "total_comments": 12,
+          "total_characters": 554,
+          "average_comment_length": 45.33,
+          "summary_compression_ratio": 1.0
+        }
+      },
+      "word_statistics": {
+        "total_words": 51,
+        "unique_words": 43,
+        "average_word_length": 6.84,
+        "most_common_words": [
+          [
+            "product",
+            5
+          ],
+          [
+            "quality",
+            3
+          ],
+          [
+            "money",
+            2
+          ],
+          [
+            "customer",
+            2
+          ],
+          [
+            "absolutely",
+            1
+          ],
+          [
+            "love",
+            1
+          ],
+          [
+            "best",
+            1
+          ],
+          [
+            "purchase",
+            1
+          ],
+          [
+            "made",
+            1
+          ],
+          [
+            "year",
+            1
+          ]
+        ],
+        "frequency_distribution": {
+          "5": 1,
+          "3": 1,
+          "2": 2,
+          "1": 39
+        },
+        "vocabulary_richness": 0.843
+      }
+    }
+  },
+  "insights_and_recommendations": {
+    "key_findings": [
+      "Overall sentiment is predominantly positive (66.67% of comments)"
+    ],
+    "sentiment_insights": [
+      "Strong positive sentiment (66.67%) suggests good stakeholder approval"
+    ],
+    "content_insights": [
+      "Top discussion themes: product, quality, money, customer, absolutely",
+      "Comments are brief (avg. 45 characters), suggesting quick feedback"
+    ],
+    "recommendations": [
+      "Low comment volume - consider extending consultation period or broader outreach",
+      "Use the generated summaries to identify common themes and concerns",
+      "Review individual high-impact comments identified through sentiment analysis",
+      "Consider the word cloud visualizations to understand stakeholder priorities"
+    ]
+  },
+  "data_processing": {
+    "file_path": "temp_ultimate_product_reviews.csv",
+    "processing_timestamp": "2025-10-07T00:42:24.568107",
+    "validation_report": {
+      "original_rows": 12,
+      "original_columns": 3,
+      "issues_found": [],
+      "cleaning_actions": [
+        "Added ID column"
+      ],
+      "final_rows": 12,
+      "final_columns": 4
+    },
+    "metadata": {
+      "total_comments": 12,
+      "columns": [
+        "comment",
+        "category",
+        "rating",
+        "id"
+      ],
+      "comment_stats": {
+        "min_length": "36",
+        "max_length": "62",
+        "avg_length": 45.333333333333336,
+        "median_length": 43.0
+      },
+      "category_distribution": {
+        "general": 12
+      }
+    },
+    "success": true
+  },
+  "source_file": "temp_ultimate_product_reviews.csv"
+}

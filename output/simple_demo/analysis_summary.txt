@@ -1,0 +1,13 @@
+eConsultation Analysis Summary
+========================================
+
+Total Comments: 30
+Analysis Date: 2025-10-06 14:30
+
+Sentiment Distribution:
+  Neutral: 13 (43.3%)
+  Positive: 11 (36.7%)
+  Negative: 6 (20.0%)
+
+Top Category: general (8 comments)
+Dominant Sentiment: neutral

@@ -1,0 +1,1155 @@
+{
+  "total_comments": 10,
+  "analysis_timestamp": "2025-10-06T14:41:57.785157",
+  "sentiment_analysis": {
+    "individual_results": [
+      {
+        "text": "I think this is a great idea and will help everyone in the community",
+        "length": 68,
+        "vader": {
+          "positive": 0.362,
+          "negative": 0.0,
+          "neutral": 0.638,
+          "compound": 0.7783
+        },
+        "textblob": {
+          "polarity": 0.8,
+          "subjectivity": 0.75,
+          "sentiment": "positive",
+          "confidence": 0.8
+        },
+        "ensemble": {
+          "sentiment": "positive",
+          "confidence": 1.0,
+          "vote_distribution": {
+            "positive": 1.0,
+            "negative": 0,
+            "neutral": 0
+          }
+        },
+        "id": 0
+      },
+      {
+        "text": "I'm not sure about the cost implications of this proposal",
+        "length": 57,
+        "vader": {
+          "positive": 0.0,
+          "negative": 0.179,
+          "neutral": 0.821,
+          "compound": -0.2411
+        },
+        "textblob": {
+          "polarity": -0.25,
+          "subjectivity": 0.8888888888888888,
+          "sentiment": "negative",
+          "confidence": 0.25
+        },
+        "ensemble": {
+          "sentiment": "negative",
+          "confidence": 1.0,
+          "vote_distribution": {
+            "positive": 0,
+            "negative": 1.0,
+            "neutral": 0
+          }
+        },
+        "id": 1
+      },
+      {
+        "text": "The timeline seems reasonable but could use some adjustments",
+        "length": 60,
+        "vader": {
+          "positive": 0.0,
+          "negative": 0.0,
+          "neutral": 1.0,
+          "compound": 0.0
+        },
+        "textblob": {
+          "polarity": 0.2,
+          "subjectivity": 0.6,
+          "sentiment": "positive",
+          "confidence": 0.2
+        },
+        "ensemble": {
+          "sentiment": "positive",
+          "confidence": 0.667,
+          "vote_distribution": {
+            "positive": 0.667,
+            "negative": 0,
+            "neutral": 0.333
+          }
+        },
+        "id": 2
+      },
+      {
+        "text": "Excellent work! This addresses all our main concerns",
+        "length": 52,
+        "vader": {
+          "positive": 0.363,
+          "negative": 0.0,
+          "neutral": 0.637,
+          "compound": 0.6114
+        },
+        "textblob": {
+          "polarity": 0.5833333333333334,
+          "subjectivity": 0.6666666666666666,
+          "sentiment": "positive",
+          "confidence": 0.5833333333333334
+        },
+        "ensemble": {
+          "sentiment": "positive",
+          "confidence": 1.0,
+          "vote_distribution": {
+            "positive": 1.0,
+            "negative": 0,
+            "neutral": 0
+          }
+        },
+        "id": 3
+      },
+      {
+        "text": "I have serious reservations about the implementation plan",
+        "length": 57,
+        "vader": {
+          "positive": 0.0,
+          "negative": 0.157,
+          "neutral": 0.843,
+          "compound": -0.0772
+        },
+        "textblob": {
+          "polarity": -0.3333333333333333,
+          "subjectivity": 0.6666666666666666,
+          "sentiment": "negative",
+          "confidence": 0.3333333333333333
+        },
+        "ensemble": {
+          "sentiment": "negative",
+          "confidence": 1.0,
+          "vote_distribution": {
+            "positive": 0,
+            "negative": 1.0,
+            "neutral": 0
+          }
+        },
+        "id": 4
+      },
+      {
+        "text": "This is exactly what we needed to solve the problem",
+        "length": 51,
+        "vader": {
+          "positive": 0.144,
+          "negative": 0.216,
+          "neutral": 0.64,
+          "compound": -0.2263
+        },
+        "textblob": {
+          "polarity": 0.25,
+          "subjectivity": 0.25,
+          "sentiment": "positive",
+          "confidence": 0.25
+        },
+        "ensemble": {
+          "sentiment": "positive",
+          "confidence": 0.525,
+          "vote_distribution": {
+            "positive": 0.525,
+            "negative": 0.475,
+            "neutral": 0
+          }
+        },
+        "id": 5
+      },
+      {
+        "text": "The technical requirements are too complex for small businesses",
+        "length": 63,
+        "vader": {
+          "positive": 0.0,
+          "negative": 0.0,
+          "neutral": 1.0,
+          "compound": 0.0
+        },
+        "textblob": {
+          "polarity": -0.18333333333333335,
+          "subjectivity": 0.3,
+          "sentiment": "negative",
+          "confidence": 0.18333333333333335
+        },
+        "ensemble": {
+          "sentiment": "negative",
+          "confidence": 0.647,
+          "vote_distribution": {
+            "positive": 0,
+            "negative": 0.647,
+            "neutral": 0.353
+          }
+        },
+        "id": 6
+      },
+      {
+        "text": "I appreciate the effort put into this consultation process",
+        "length": 58,
+        "vader": {
+          "positive": 0.252,
+          "negative": 0.0,
+          "neutral": 0.748,
+          "compound": 0.4019
+        },
+        "textblob": {
+          "polarity": 0.0,
+          "subjectivity": 0.0,
+          "sentiment": "neutral",
+          "confidence": 0.0
+        },
+        "ensemble": {
+          "sentiment": "positive",
+          "confidence": 0.801,
+          "vote_distribution": {
+            "positive": 0.801,
+            "negative": 0,
+            "neutral": 0.199
+          }
+        },
+        "id": 7
+      },
+      {
+        "text": "More time is needed to properly evaluate the impacts",
+        "length": 52,
+        "vader": {
+          "positive": 0.0,
+          "negative": 0.0,
+          "neutral": 1.0,
+          "compound": 0.0
+        },
+        "textblob": {
+          "polarity": 0.25,
+          "subjectivity": 0.3,
+          "sentiment": "positive",
+          "confidence": 0.25
+        },
+        "ensemble": {
+          "sentiment": "positive",
+          "confidence": 0.714,
+          "vote_distribution": {
+            "positive": 0.714,
+            "negative": 0,
+            "neutral": 0.286
+          }
+        },
+        "id": 8
+      },
+      {
+        "text": "Overall supportive but would like some minor modifications",
+        "length": 58,
+        "vader": {
+          "positive": 0.447,
+          "negative": 0.0,
+          "neutral": 0.553,
+          "compound": 0.5927
+        },
+        "textblob": {
+          "polarity": 0.15,
+          "subjectivity": 0.39999999999999997,
+          "sentiment": "positive",
+          "confidence": 0.15
+        },
+        "ensemble": {
+          "sentiment": "positive",
+          "confidence": 1.0,
+          "vote_distribution": {
+            "positive": 1.0,
+            "negative": 0,
+            "neutral": 0
+          }
+        },
+        "id": 9
+      }
+    ],
+    "overall_statistics": {
+      "total_comments": 10,
+      "average_length": 57.6,
+      "sentiment_distribution": {
+        "vader": {
+          "negative": {
+            "count": 3,
+            "percentage": 30.0
+          },
+          "neutral": {
+            "count": 3,
+            "percentage": 30.0
+          },
+          "positive": {
+            "count": 4,
+            "percentage": 40.0
+          }
+        },
+        "textblob": {
+          "negative": {
+            "count": 3,
+            "percentage": 30.0
+          },
+          "neutral": {
+            "count": 1,
+            "percentage": 10.0
+          },
+          "positive": {
+            "count": 6,
+            "percentage": 60.0
+          }
+        },
+        "ensemble": {
+          "negative": {
+            "count": 3,
+            "percentage": 30.0
+          },
+          "positive": {
+            "count": 7,
+            "percentage": 70.0
+          }
+        }
+      }
+    }
+  },
+  "summarization": {
+    "individual_summaries": [
+      {
+        "original_length": 68,
+        "extractive_summary": "I think this is a great idea and will help everyone in the community",
+        "abstractive_summary": "I think this is a great idea and will help everyone in the community",
+        "key_sentences": [
+          "I think this is a great idea and will help everyone in the community"
+        ],
+        "compression_ratio": 1.0,
+        "id": 0,
+        "original_text": "I think this is a great idea and will help everyone in the community"
+      },
+      {
+        "original_length": 57,
+        "extractive_summary": "Im not sure about the cost implications of this proposal",
+        "abstractive_summary": "Im not sure about the cost implications of this proposal",
+        "key_sentences": [
+          "Im not sure about the cost implications of this proposal"
+        ],
+        "compression_ratio": 0.982,
+        "id": 1,
+        "original_text": "I'm not sure about the cost implications of this proposal"
+      },
+      {
+        "original_length": 60,
+        "extractive_summary": "The timeline seems reasonable but could use some adjustments",
+        "abstractive_summary": "The timeline seems reasonable but could use some adjustments",
+        "key_sentences": [
+          "The timeline seems reasonable but could use some adjustments"
+        ],
+        "compression_ratio": 1.0,
+        "id": 2,
+        "original_text": "The timeline seems reasonable but could use some adjustments"
+      },
+      {
+        "original_length": 52,
+        "extractive_summary": "Excellent work! This addresses all our main concerns",
+        "abstractive_summary": "Excellent work! This addresses all our main concerns",
+        "key_sentences": [
+          "Excellent work!",
+          "This addresses all our main concerns"
+        ],
+        "compression_ratio": 1.0,
+        "id": 3,
+        "original_text": "Excellent work! This addresses all our main concerns"
+      },
+      {
+        "original_length": 57,
+        "extractive_summary": "I have serious reservations about the implementation plan",
+        "abstractive_summary": "I have serious reservations about the implementation plan",
+        "key_sentences": [
+          "I have serious reservations about the implementation plan"
+        ],
+        "compression_ratio": 1.0,
+        "id": 4,
+        "original_text": "I have serious reservations about the implementation plan"
+      },
+      {
+        "original_length": 51,
+        "extractive_summary": "This is exactly what we needed to solve the problem",
+        "abstractive_summary": "This is exactly what we needed to solve the problem",
+        "key_sentences": [
+          "This is exactly what we needed to solve the problem"
+        ],
+        "compression_ratio": 1.0,
+        "id": 5,
+        "original_text": "This is exactly what we needed to solve the problem"
+      },
+      {
+        "original_length": 63,
+        "extractive_summary": "The technical requirements are too complex for small businesses",
+        "abstractive_summary": "The technical requirements are too complex for small businesses",
+        "key_sentences": [
+          "The technical requirements are too complex for small businesses"
+        ],
+        "compression_ratio": 1.0,
+        "id": 6,
+        "original_text": "The technical requirements are too complex for small businesses"
+      },
+      {
+        "original_length": 58,
+        "extractive_summary": "I appreciate the effort put into this consultation process",
+        "abstractive_summary": "I appreciate the effort put into this consultation process",
+        "key_sentences": [
+          "I appreciate the effort put into this consultation process"
+        ],
+        "compression_ratio": 1.0,
+        "id": 7,
+        "original_text": "I appreciate the effort put into this consultation process"
+      },
+      {
+        "original_length": 52,
+        "extractive_summary": "More time is needed to properly evaluate the impacts",
+        "abstractive_summary": "More time is needed to properly evaluate the impacts",
+        "key_sentences": [
+          "More time is needed to properly evaluate the impacts"
+        ],
+        "compression_ratio": 1.0,
+        "id": 8,
+        "original_text": "More time is needed to properly evaluate the impacts"
+      },
+      {
+        "original_length": 58,
+        "extractive_summary": "Overall supportive but would like some minor modifications",
+        "abstractive_summary": "Overall supportive but would like some minor modifications",
+        "key_sentences": [
+          "Overall supportive but would like some minor modifications"
+        ],
+        "compression_ratio": 1.0,
+        "id": 9,
+        "original_text": "Overall supportive but would like some minor modifications"
+      }
+    ],
+    "overall_summary": {
+      "overall_summary": "I think this is a great idea and will help everyone in the community Im not sure about the cost implications of this proposal The timeline seems reasonable but could use some adjustments Excellent work! This addresses all our main concerns I have serious reservations about the implementation plan This is exactly what we needed to solve the problem The technical requirements are too complex for small businesses I appreciate the effort put into this consultation process More time is needed to properly evaluate the impacts Overall supportive but would like some minor modifications",
+      "key_themes": [
+        {
+          "theme": "needed",
+          "frequency": 2
+        },
+        {
+          "theme": "think",
+          "frequency": 1
+        },
+        {
+          "theme": "great",
+          "frequency": 1
+        },
+        {
+          "theme": "idea",
+          "frequency": 1
+        },
+        {
+          "theme": "help",
+          "frequency": 1
+        },
+        {
+          "theme": "everyone",
+          "frequency": 1
+        },
+        {
+          "theme": "community",
+          "frequency": 1
+        },
+        {
+          "theme": "sure",
+          "frequency": 1
+        },
+        {
+          "theme": "cost",
+          "frequency": 1
+        },
+        {
+          "theme": "implications",
+          "frequency": 1
+        }
+      ],
+      "most_common_concerns": [
+        "I think this is a great idea and will help everyone in the community",
+        "This is exactly what we needed to solve the problem",
+        "The technical requirements are too complex for small businesses",
+        "More time is needed to properly evaluate the impacts",
+        "The timeline seems reasonable but could use some adjustments"
+      ],
+      "statistics": {
+        "total_comments": 10,
+        "total_characters": 584,
+        "average_comment_length": 57.6,
+        "summary_compression_ratio": 1.0
+      }
+    }
+  },
+  "visualizations": {
+    "wordcloud_files": {
+      "basic_wordcloud": "output\\test_simple\\wordcloud_econsultation_analysis_-_overall.png",
+      "frequency_chart": "output\\test_simple\\frequency_chart_econsultation_analysis_-_top_keywords.png",
+      "sentiment_wordcloud_0": "output\\test_simple\\wordcloud_econsultation_analysis_-_sentiment_-_positive.png",
+      "sentiment_wordcloud_1": "output\\test_simple\\wordcloud_econsultation_analysis_-_sentiment_-_negative.png",
+      "sentiment_frequency_chart": "output\\test_simple\\sentiment_frequency_econsultation_analysis_-_keywords_by_sentiment.png"
+    },
+    "word_statistics": {
+      "total_words": 47,
+      "unique_words": 46,
+      "average_word_length": 7.39,
+      "most_common_words": [
+        [
+          "needed",
+          2
+        ],
+        [
+          "think",
+          1
+        ],
+        [
+          "great",
+          1
+        ],
+        [
+          "idea",
+          1
+        ],
+        [
+          "help",
+          1
+        ],
+        [
+          "everyone",
+          1
+        ],
+        [
+          "community",
+          1
+        ],
+        [
+          "sure",
+          1
+        ],
+        [
+          "cost",
+          1
+        ],
+        [
+          "implications",
+          1
+        ]
+      ],
+      "frequency_distribution": {
+        "2": 1,
+        "1": 45
+      },
+      "vocabulary_richness": 0.979
+    }
+  },
+  "category_analysis": {
+    "financial": {
+      "comment_count": 1,
+      "sentiment_statistics": {
+        "total_comments": 1,
+        "average_length": 57.0,
+        "sentiment_distribution": {
+          "vader": {
+            "negative": {
+              "count": 1,
+              "percentage": 100.0
+            }
+          },
+          "textblob": {
+            "negative": {
+              "count": 1,
+              "percentage": 100.0
+            }
+          },
+          "ensemble": {
+            "negative": {
+              "count": 1,
+              "percentage": 100.0
+            }
+          }
+        }
+      },
+      "summary": {
+        "overall_summary": "Im not sure about the cost implications of this proposal",
+        "key_themes": [
+          {
+            "theme": "sure",
+            "frequency": 1
+          },
+          {
+            "theme": "cost",
+            "frequency": 1
+          },
+          {
+            "theme": "implications",
+            "frequency": 1
+          },
+          {
+            "theme": "proposal",
+            "frequency": 1
+          }
+        ],
+        "most_common_concerns": [
+          "I'm not sure about the cost implications of this proposal"
+        ],
+        "statistics": {
+          "total_comments": 1,
+          "total_characters": 56,
+          "average_comment_length": 57.0,
+          "summary_compression_ratio": 1.0
+        }
+      },
+      "word_statistics": {
+        "total_words": 4,
+        "unique_words": 4,
+        "average_word_length": 7.0,
+        "most_common_words": [
+          [
+            "sure",
+            1
+          ],
+          [
+            "cost",
+            1
+          ],
+          [
+            "implications",
+            1
+          ],
+          [
+            "proposal",
+            1
+          ]
+        ],
+        "frequency_distribution": {
+          "1": 4
+        },
+        "vocabulary_richness": 1.0
+      }
+    },
+    "general": {
+      "comment_count": 5,
+      "sentiment_statistics": {
+        "total_comments": 5,
+        "average_length": 57.2,
+        "sentiment_distribution": {
+          "vader": {
+            "negative": {
+              "count": 2,
+              "percentage": 40.0
+            },
+            "positive": {
+              "count": 3,
+              "percentage": 60.0
+            }
+          },
+          "textblob": {
+            "negative": {
+              "count": 1,
+              "percentage": 20.0
+            },
+            "positive": {
+              "count": 4,
+              "percentage": 80.0
+            }
+          },
+          "ensemble": {
+            "negative": {
+              "count": 1,
+              "percentage": 20.0
+            },
+            "positive": {
+              "count": 4,
+              "percentage": 80.0
+            }
+          }
+        }
+      },
+      "summary": {
+        "overall_summary": "I think this is a great idea and will help everyone in the community Excellent work! This addresses all our main concerns I have serious reservations about the implementation plan This is exactly what we needed to solve the problem Overall supportive but would like some minor modifications",
+        "key_themes": [
+          {
+            "theme": "think",
+            "frequency": 1
+          },
+          {
+            "theme": "great",
+            "frequency": 1
+          },
+          {
+            "theme": "idea",
+            "frequency": 1
+          },
+          {
+            "theme": "help",
+            "frequency": 1
+          },
+          {
+            "theme": "everyone",
+            "frequency": 1
+          },
+          {
+            "theme": "community",
+            "frequency": 1
+          },
+          {
+            "theme": "excellent",
+            "frequency": 1
+          },
+          {
+            "theme": "work",
+            "frequency": 1
+          },
+          {
+            "theme": "addresses",
+            "frequency": 1
+          },
+          {
+            "theme": "main",
+            "frequency": 1
+          }
+        ],
+        "most_common_concerns": [
+          "I think this is a great idea and will help everyone in the community",
+          "Overall supportive but would like some minor modifications",
+          "I have serious reservations about the implementation plan",
+          "This is exactly what we needed to solve the problem",
+          "This addresses all our main concerns"
+        ],
+        "statistics": {
+          "total_comments": 5,
+          "total_characters": 290,
+          "average_comment_length": 57.2,
+          "summary_compression_ratio": 1.0
+        }
+      },
+      "word_statistics": {
+        "total_words": 24,
+        "unique_words": 24,
+        "average_word_length": 7.08,
+        "most_common_words": [
+          [
+            "think",
+            1
+          ],
+          [
+            "great",
+            1
+          ],
+          [
+            "idea",
+            1
+          ],
+          [
+            "help",
+            1
+          ],
+          [
+            "everyone",
+            1
+          ],
+          [
+            "community",
+            1
+          ],
+          [
+            "excellent",
+            1
+          ],
+          [
+            "work",
+            1
+          ],
+          [
+            "addresses",
+            1
+          ],
+          [
+            "main",
+            1
+          ]
+        ],
+        "frequency_distribution": {
+          "1": 24
+        },
+        "vocabulary_richness": 1.0
+      }
+    },
+    "procedure": {
+      "comment_count": 1,
+      "sentiment_statistics": {
+        "total_comments": 1,
+        "average_length": 58.0,
+        "sentiment_distribution": {
+          "vader": {
+            "positive": {
+              "count": 1,
+              "percentage": 100.0
+            }
+          },
+          "textblob": {
+            "neutral": {
+              "count": 1,
+              "percentage": 100.0
+            }
+          },
+          "ensemble": {
+            "positive": {
+              "count": 1,
+              "percentage": 100.0
+            }
+          }
+        }
+      },
+      "summary": {
+        "overall_summary": "I appreciate the effort put into this consultation process",
+        "key_themes": [
+          {
+            "theme": "appreciate",
+            "frequency": 1
+          },
+          {
+            "theme": "effort",
+            "frequency": 1
+          },
+          {
+            "theme": "consultation",
+            "frequency": 1
+          },
+          {
+            "theme": "process",
+            "frequency": 1
+          }
+        ],
+        "most_common_concerns": [
+          "I appreciate the effort put into this consultation process"
+        ],
+        "statistics": {
+          "total_comments": 1,
+          "total_characters": 58,
+          "average_comment_length": 58.0,
+          "summary_compression_ratio": 1.0
+        }
+      },
+      "word_statistics": {
+        "total_words": 5,
+        "unique_words": 5,
+        "average_word_length": 7.6,
+        "most_common_words": [
+          [
+            "appreciate",
+            1
+          ],
+          [
+            "effort",
+            1
+          ],
+          [
+            "put",
+            1
+          ],
+          [
+            "consultation",
+            1
+          ],
+          [
+            "process",
+            1
+          ]
+        ],
+        "frequency_distribution": {
+          "1": 5
+        },
+        "vocabulary_richness": 1.0
+      }
+    },
+    "technical": {
+      "comment_count": 1,
+      "sentiment_statistics": {
+        "total_comments": 1,
+        "average_length": 63.0,
+        "sentiment_distribution": {
+          "vader": {
+            "neutral": {
+              "count": 1,
+              "percentage": 100.0
+            }
+          },
+          "textblob": {
+            "negative": {
+              "count": 1,
+              "percentage": 100.0
+            }
+          },
+          "ensemble": {
+            "negative": {
+              "count": 1,
+              "percentage": 100.0
+            }
+          }
+        }
+      },
+      "summary": {
+        "overall_summary": "The technical requirements are too complex for small businesses",
+        "key_themes": [
+          {
+            "theme": "technical",
+            "frequency": 1
+          },
+          {
+            "theme": "requirements",
+            "frequency": 1
+          },
+          {
+            "theme": "complex",
+            "frequency": 1
+          },
+          {
+            "theme": "small",
+            "frequency": 1
+          },
+          {
+            "theme": "businesses",
+            "frequency": 1
+          }
+        ],
+        "most_common_concerns": [
+          "The technical requirements are too complex for small businesses"
+        ],
+        "statistics": {
+          "total_comments": 1,
+          "total_characters": 63,
+          "average_comment_length": 63.0,
+          "summary_compression_ratio": 1.0
+        }
+      },
+      "word_statistics": {
+        "total_words": 5,
+        "unique_words": 5,
+        "average_word_length": 8.6,
+        "most_common_words": [
+          [
+            "technical",
+            1
+          ],
+          [
+            "requirements",
+            1
+          ],
+          [
+            "complex",
+            1
+          ],
+          [
+            "small",
+            1
+          ],
+          [
+            "businesses",
+            1
+          ]
+        ],
+        "frequency_distribution": {
+          "1": 5
+        },
+        "vocabulary_richness": 1.0
+      }
+    },
+    "timeline": {
+      "comment_count": 2,
+      "sentiment_statistics": {
+        "total_comments": 2,
+        "average_length": 56.0,
+        "sentiment_distribution": {
+          "vader": {
+            "neutral": {
+              "count": 2,
+              "percentage": 100.0
+            }
+          },
+          "textblob": {
+            "positive": {
+              "count": 2,
+              "percentage": 100.0
+            }
+          },
+          "ensemble": {
+            "positive": {
+              "count": 2,
+              "percentage": 100.0
+            }
+          }
+        }
+      },
+      "summary": {
+        "overall_summary": "The timeline seems reasonable but could use some adjustments More time is needed to properly evaluate the impacts",
+        "key_themes": [
+          {
+            "theme": "timeline",
+            "frequency": 1
+          },
+          {
+            "theme": "seems",
+            "frequency": 1
+          },
+          {
+            "theme": "reasonable",
+            "frequency": 1
+          },
+          {
+            "theme": "could",
+            "frequency": 1
+          },
+          {
+            "theme": "adjustments",
+            "frequency": 1
+          },
+          {
+            "theme": "time",
+            "frequency": 1
+          },
+          {
+            "theme": "needed",
+            "frequency": 1
+          },
+          {
+            "theme": "properly",
+            "frequency": 1
+          },
+          {
+            "theme": "evaluate",
+            "frequency": 1
+          },
+          {
+            "theme": "impacts",
+            "frequency": 1
+          }
+        ],
+        "most_common_concerns": [
+          "The timeline seems reasonable but could use some adjustments",
+          "More time is needed to properly evaluate the impacts"
+        ],
+        "statistics": {
+          "total_comments": 2,
+          "total_characters": 113,
+          "average_comment_length": 56.0,
+          "summary_compression_ratio": 1.0
+        }
+      },
+      "word_statistics": {
+        "total_words": 9,
+        "unique_words": 9,
+        "average_word_length": 7.44,
+        "most_common_words": [
+          [
+            "timeline",
+            1
+          ],
+          [
+            "seems",
+            1
+          ],
+          [
+            "reasonable",
+            1
+          ],
+          [
+            "adjustments",
+            1
+          ],
+          [
+            "time",
+            1
+          ],
+          [
+            "needed",
+            1
+          ],
+          [
+            "properly",
+            1
+          ],
+          [
+            "evaluate",
+            1
+          ],
+          [
+            "impacts",
+            1
+          ]
+        ],
+        "frequency_distribution": {
+          "1": 9
+        },
+        "vocabulary_richness": 1.0
+      }
+    }
+  },
+  "insights_and_recommendations": {
+    "key_findings": [
+      "Overall sentiment is predominantly positive (70.0% of comments)"
+    ],
+    "sentiment_insights": [
+      "Strong positive sentiment (70.0%) suggests good stakeholder approval"
+    ],
+    "content_insights": [
+      "Top discussion themes: needed, think, great, idea, help",
+      "Comments are brief (avg. 58 characters), suggesting quick feedback",
+      "Category 'financial' has the highest negative sentiment (100.0%)"
+    ],
+    "recommendations": [
+      "Focus attention on issues in the 'financial' category",
+      "Low comment volume - consider extending consultation period or broader outreach",
+      "Use the generated summaries to identify common themes and concerns",
+      "Review individual high-impact comments identified through sentiment analysis",
+      "Consider the word cloud visualizations to understand stakeholder priorities"
+    ]
+  },
+  "data_processing": {
+    "file_path": "test_comments.csv",
+    "processing_timestamp": "2025-10-06T14:41:39.607819",
+    "validation_report": {
+      "original_rows": 10,
+      "original_columns": 3,
+      "issues_found": [],
+      "cleaning_actions": [
+        "Added ID column"
+      ],
+      "final_rows": 10,
+      "final_columns": 4
+    },
+    "metadata": {
+      "total_comments": 10,
+      "columns": [
+        "comment",
+        "category",
+        "stakeholder",
+        "id"
+      ],
+      "comment_stats": {
+        "min_length": "51",
+        "max_length": "68",
+        "avg_length": 57.6,
+        "median_length": 57.5
+      },
+      "category_distribution": {
+        "general": 5,
+        "timeline": 2,
+        "financial": 1,
+        "technical": 1,
+        "procedure": 1
+      },
+      "unique_stakeholders": 10,
+      "top_stakeholders": {
+        "John Doe": 1,
+        "Jane Smith": 1,
+        "Bob Johnson": 1,
+        "Alice Brown": 1,
+        "Mike Wilson": 1
+      }
+    },
+    "success": true
+  },
+  "source_file": "test_comments.csv"
+}

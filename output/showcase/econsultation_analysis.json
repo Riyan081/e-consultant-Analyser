@@ -1,0 +1,2430 @@
+{
+  "total_comments": 30,
+  "analysis_timestamp": "2025-10-06T14:59:10.925407",
+  "sentiment_analysis": {
+    "individual_results": [
+      {
+        "text": "The proposed amendments to the compliance framework are comprehensive and well-thought-out. However,...",
+        "length": 243,
+        "vader": {
+          "positive": 0.055,
+          "negative": 0.044,
+          "neutral": 0.902,
+          "compound": 0.1027
+        },
+        "textblob": {
+          "polarity": -0.1378787878787879,
+          "subjectivity": 0.4181818181818182,
+          "sentiment": "negative",
+          "confidence": 0.1378787878787879
+        },
+        "ensemble": {
+          "sentiment": "negative",
+          "confidence": 0.573,
+          "vote_distribution": {
+            "positive": 0.427,
+            "negative": 0.573,
+            "neutral": 0
+          }
+        },
+        "id": 0
+      },
+      {
+        "text": "I strongly support this amendment as it provides much-needed clarity on data protection requirements...",
+        "length": 197,
+        "vader": {
+          "positive": 0.348,
+          "negative": 0.0,
+          "neutral": 0.652,
+          "compound": 0.8957
+        },
+        "textblob": {
+          "polarity": 0.12083333333333333,
+          "subjectivity": 0.4041666666666667,
+          "sentiment": "positive",
+          "confidence": 0.12083333333333333
+        },
+        "ensemble": {
+          "sentiment": "positive",
+          "confidence": 1.0,
+          "vote_distribution": {
+            "positive": 1.0,
+            "negative": 0,
+            "neutral": 0
+          }
+        },
+        "id": 1
+      },
+      {
+        "text": "The financial impact of these changes has not been adequately assessed. The cost burden on SMEs coul...",
+        "length": 180,
+        "vader": {
+          "positive": 0.048,
+          "negative": 0.22,
+          "neutral": 0.732,
+          "compound": -0.7665
+        },
+        "textblob": {
+          "polarity": -0.12500000000000003,
+          "subjectivity": 0.41666666666666663,
+          "sentiment": "negative",
+          "confidence": 0.12500000000000003
+        },
+        "ensemble": {
+          "sentiment": "negative",
+          "confidence": 1.0,
+          "vote_distribution": {
+            "positive": 0,
+            "negative": 1.0,
+            "neutral": 0
+          }
+        },
+        "id": 2
+      },
+      {
+        "text": "Excellent initiative! This modernization of the regulatory framework is long overdue. The digital-fi...",
+        "length": 172,
+        "vader": {
+          "positive": 0.154,
+          "negative": 0.112,
+          "neutral": 0.734,
+          "compound": 0.2714
+        },
+        "textblob": {
+          "polarity": 0.475,
+          "subjectivity": 0.7,
+          "sentiment": "positive",
+          "confidence": 0.475
+        },
+        "ensemble": {
+          "sentiment": "positive",
+          "confidence": 1.0,
+          "vote_distribution": {
+            "positive": 1.0,
+            "negative": 0,
+            "neutral": 0
+          }
+        },
+        "id": 3
+      },
+      {
+        "text": "While I appreciate the intent behind these amendments, the proposed penalty structure seems dispropo...",
+        "length": 177,
+        "vader": {
+          "positive": 0.097,
+          "negative": 0.108,
+          "neutral": 0.794,
+          "compound": -0.0772
+        },
+        "textblob": {
+          "polarity": 0.275,
+          "subjectivity": 0.55,
+          "sentiment": "positive",
+          "confidence": 0.275
+        },
+        "ensemble": {
+          "sentiment": "positive",
+          "confidence": 0.781,
+          "vote_distribution": {
+            "positive": 0.781,
+            "negative": 0.219,
+            "neutral": 0
+          }
+        },
+        "id": 4
+      },
+      {
+        "text": "The consultation period has been insufficient. Such major regulatory changes require extensive indus...",
+        "length": 156,
+        "vader": {
+          "positive": 0.0,
+          "negative": 0.0,
+          "neutral": 1.0,
+          "compound": 0.0
+        },
+        "textblob": {
+          "polarity": -0.0475,
+          "subjectivity": 0.3666666666666667,
+          "sentiment": "neutral",
+          "confidence": 0.0475
+        },
+        "ensemble": {
+          "sentiment": "neutral",
+          "confidence": 1.0,
+          "vote_distribution": {
+            "positive": 0,
+            "negative": 0,
+            "neutral": 1.0
+          }
+        },
+        "id": 5
+      },
+      {
+        "text": "I commend the government for taking stakeholder feedback seriously. The revised draft addresses most...",
+        "length": 157,
+        "vader": {
+          "positive": 0.123,
+          "negative": 0.072,
+          "neutral": 0.805,
+          "compound": 0.296
+        },
+        "textblob": {
+          "polarity": 0.05555555555555556,
+          "subjectivity": 0.5555555555555555,
+          "sentiment": "neutral",
+          "confidence": 0.05555555555555556
+        },
+        "ensemble": {
+          "sentiment": "positive",
+          "confidence": 0.842,
+          "vote_distribution": {
+            "positive": 0.842,
+            "negative": 0,
+            "neutral": 0.158
+          }
+        },
+        "id": 6
+      },
+      {
+        "text": "The new reporting requirements are overly complex and will create significant administrative burden....",
+        "length": 160,
+        "vader": {
+          "positive": 0.247,
+          "negative": 0.116,
+          "neutral": 0.637,
+          "compound": 0.3182
+        },
+        "textblob": {
+          "polarity": 0.07045454545454545,
+          "subjectivity": 0.5765151515151515,
+          "sentiment": "neutral",
+          "confidence": 0.07045454545454545
+        },
+        "ensemble": {
+          "sentiment": "positive",
+          "confidence": 0.819,
+          "vote_distribution": {
+            "positive": 0.819,
+            "negative": 0,
+            "neutral": 0.181
+          }
+        },
+        "id": 7
+      },
+      {
+        "text": "This regulation strikes the right balance between necessary oversight and business flexibility. The ...",
+        "length": 142,
+        "vader": {
+          "positive": 0.245,
+          "negative": 0.108,
+          "neutral": 0.647,
+          "compound": 0.4927
+        },
+        "textblob": {
+          "polarity": 0.36190476190476195,
+          "subjectivity": 0.8119047619047618,
+          "sentiment": "positive",
+          "confidence": 0.36190476190476195
+        },
+        "ensemble": {
+          "sentiment": "positive",
+          "confidence": 1.0,
+          "vote_distribution": {
+            "positive": 1.0,
+            "negative": 0,
+            "neutral": 0
+          }
+        },
+        "id": 8
+      },
+      {
+        "text": "The proposed changes to section 12.3 regarding data retention are unclear. We need more specific gui...",
+        "length": 157,
+        "vader": {
+          "positive": 0.0,
+          "negative": 0.087,
+          "neutral": 0.913,
+          "compound": -0.25
+        },
+        "textblob": {
+          "polarity": 0.2333333333333333,
+          "subjectivity": 0.4083333333333334,
+          "sentiment": "positive",
+          "confidence": 0.2333333333333333
+        },
+        "ensemble": {
+          "sentiment": "negative",
+          "confidence": 0.517,
+          "vote_distribution": {
+            "positive": 0.483,
+            "negative": 0.517,
+            "neutral": 0
+          }
+        },
+        "id": 9
+      },
+      {
+        "text": "As a legal practitioner, I find the amendment comprehensive but the language in clause 15(b) is ambi...",
+        "length": 171,
+        "vader": {
+          "positive": 0.103,
+          "negative": 0.0,
+          "neutral": 0.897,
+          "compound": 0.1901
+        },
+        "textblob": {
+          "polarity": 0.06666666666666667,
+          "subjectivity": 0.43333333333333335,
+          "sentiment": "neutral",
+          "confidence": 0.06666666666666667
+        },
+        "ensemble": {
+          "sentiment": "positive",
+          "confidence": 0.74,
+          "vote_distribution": {
+            "positive": 0.74,
+            "negative": 0,
+            "neutral": 0.26
+          }
+        },
+        "id": 10
+      },
+      {
+        "text": "The cost-benefit analysis appears flawed. The estimated compliance costs are significantly underesti...",
+        "length": 140,
+        "vader": {
+          "positive": 0.0,
+          "negative": 0.257,
+          "neutral": 0.743,
+          "compound": -0.6369
+        },
+        "textblob": {
+          "polarity": -0.041666666666666664,
+          "subjectivity": 0.4583333333333333,
+          "sentiment": "neutral",
+          "confidence": 0.041666666666666664
+        },
+        "ensemble": {
+          "sentiment": "negative",
+          "confidence": 0.939,
+          "vote_distribution": {
+            "positive": 0,
+            "negative": 0.939,
+            "neutral": 0.061
+          }
+        },
+        "id": 11
+      },
+      {
+        "text": "We support the overall direction but request reconsideration of the mandatory training requirements....",
+        "length": 181,
+        "vader": {
+          "positive": 0.224,
+          "negative": 0.0,
+          "neutral": 0.776,
+          "compound": 0.5423
+        },
+        "textblob": {
+          "polarity": 0.125,
+          "subjectivity": 0.425,
+          "sentiment": "positive",
+          "confidence": 0.125
+        },
+        "ensemble": {
+          "sentiment": "positive",
+          "confidence": 1.0,
+          "vote_distribution": {
+            "positive": 1.0,
+            "negative": 0,
+            "neutral": 0
+          }
+        },
+        "id": 12
+      },
+      {
+        "text": "The digital transformation aspects are commendable. However, the cybersecurity requirements need to ...",
+        "length": 158,
+        "vader": {
+          "positive": 0.0,
+          "negative": 0.0,
+          "neutral": 1.0,
+          "compound": 0.0
+        },
+        "textblob": {
+          "polarity": 0.125,
+          "subjectivity": 0.15625,
+          "sentiment": "positive",
+          "confidence": 0.125
+        },
+        "ensemble": {
+          "sentiment": "positive",
+          "confidence": 0.556,
+          "vote_distribution": {
+            "positive": 0.556,
+            "negative": 0,
+            "neutral": 0.444
+          }
+        },
+        "id": 13
+      },
+      {
+        "text": "This regulation will level the playing field for all market participants. The standardized approach ...",
+        "length": 149,
+        "vader": {
+          "positive": 0.079,
+          "negative": 0.0,
+          "neutral": 0.921,
+          "compound": 0.2023
+        },
+        "textblob": {
+          "polarity": 0.25,
+          "subjectivity": 0.25,
+          "sentiment": "positive",
+          "confidence": 0.25
+        },
+        "ensemble": {
+          "sentiment": "positive",
+          "confidence": 1.0,
+          "vote_distribution": {
+            "positive": 1.0,
+            "negative": 0,
+            "neutral": 0
+          }
+        },
+        "id": 14
+      },
+      {
+        "text": "The implementation timeline conflicts with our financial year-end reporting. Please consider extendi...",
+        "length": 143,
+        "vader": {
+          "positive": 0.216,
+          "negative": 0.104,
+          "neutral": 0.68,
+          "compound": 0.4215
+        },
+        "textblob": {
+          "polarity": 0.09999999999999999,
+          "subjectivity": 0.4000000000000001,
+          "sentiment": "neutral",
+          "confidence": 0.09999999999999999
+        },
+        "ensemble": {
+          "sentiment": "positive",
+          "confidence": 0.808,
+          "vote_distribution": {
+            "positive": 0.808,
+            "negative": 0,
+            "neutral": 0.192
+          }
+        },
+        "id": 15
+      },
+      {
+        "text": "While supportive of the goals, the proposed audit frequency is excessive. Annual audits would be mor...",
+        "length": 153,
+        "vader": {
+          "positive": 0.095,
+          "negative": 0.0,
+          "neutral": 0.905,
+          "compound": 0.296
+        },
+        "textblob": {
+          "polarity": 0.2375,
+          "subjectivity": 0.775,
+          "sentiment": "positive",
+          "confidence": 0.2375
+        },
+        "ensemble": {
+          "sentiment": "positive",
+          "confidence": 1.0,
+          "vote_distribution": {
+            "positive": 1.0,
+            "negative": 0,
+            "neutral": 0
+          }
+        },
+        "id": 16
+      },
+      {
+        "text": "The exemption criteria for small entities are well-crafted and recognize the different capacity leve...",
+        "length": 158,
+        "vader": {
+          "positive": 0.111,
+          "negative": 0.0,
+          "neutral": 0.889,
+          "compound": 0.3612
+        },
+        "textblob": {
+          "polarity": -0.125,
+          "subjectivity": 0.5,
+          "sentiment": "negative",
+          "confidence": 0.125
+        },
+        "ensemble": {
+          "sentiment": "positive",
+          "confidence": 0.743,
+          "vote_distribution": {
+            "positive": 0.743,
+            "negative": 0.257,
+            "neutral": 0
+          }
+        },
+        "id": 17
+      },
+      {
+        "text": "The penalty provisions lack proportionality. First-time offenders should receive warnings rather tha...",
+        "length": 132,
+        "vader": {
+          "positive": 0.0,
+          "negative": 0.476,
+          "neutral": 0.524,
+          "compound": -0.8402
+        },
+        "textblob": {
+          "polarity": 0.0,
+          "subjectivity": 0.0,
+          "sentiment": "neutral",
+          "confidence": 0.0
+        },
+        "ensemble": {
+          "sentiment": "negative",
+          "confidence": 0.894,
+          "vote_distribution": {
+            "positive": 0,
+            "negative": 0.894,
+            "neutral": 0.106
+          }
+        },
+        "id": 18
+      },
+      {
+        "text": "I appreciate the efforts to modernize but the proposed system lacks interoperability with existing p...",
+        "length": 162,
+        "vader": {
+          "positive": 0.324,
+          "negative": 0.0,
+          "neutral": 0.676,
+          "compound": 0.7311
+        },
+        "textblob": {
+          "polarity": 0.375,
+          "subjectivity": 0.875,
+          "sentiment": "positive",
+          "confidence": 0.375
+        },
+        "ensemble": {
+          "sentiment": "positive",
+          "confidence": 1.0,
+          "vote_distribution": {
+            "positive": 1.0,
+            "negative": 0,
+            "neutral": 0
+          }
+        },
+        "id": 19
+      },
+      {
+        "text": "The regulatory impact assessment understates the operational challenges. Implementation will require...",
+        "length": 163,
+        "vader": {
+          "positive": 0.171,
+          "negative": 0.0,
+          "neutral": 0.829,
+          "compound": 0.2732
+        },
+        "textblob": {
+          "polarity": 0.0,
+          "subjectivity": 0.0,
+          "sentiment": "neutral",
+          "confidence": 0.0
+        },
+        "ensemble": {
+          "sentiment": "positive",
+          "confidence": 0.732,
+          "vote_distribution": {
+            "positive": 0.732,
+            "negative": 0,
+            "neutral": 0.268
+          }
+        },
+        "id": 20
+      },
+      {
+        "text": "Excellent work on addressing environmental considerations. The sustainability reporting requirements...",
+        "length": 147,
+        "vader": {
+          "positive": 0.361,
+          "negative": 0.0,
+          "neutral": 0.639,
+          "compound": 0.836
+        },
+        "textblob": {
+          "polarity": 0.6666666666666666,
+          "subjectivity": 0.6666666666666666,
+          "sentiment": "positive",
+          "confidence": 0.6666666666666666
+        },
+        "ensemble": {
+          "sentiment": "positive",
+          "confidence": 1.0,
+          "vote_distribution": {
+            "positive": 1.0,
+            "negative": 0,
+            "neutral": 0
+          }
+        },
+        "id": 21
+      },
+      {
+        "text": "The proposed changes to dispute resolution mechanisms are problematic. The current arbitration proce...",
+        "length": 146,
+        "vader": {
+          "positive": 0.085,
+          "negative": 0.227,
+          "neutral": 0.688,
+          "compound": -0.5423
+        },
+        "textblob": {
+          "polarity": 0.03125,
+          "subjectivity": 0.45,
+          "sentiment": "neutral",
+          "confidence": 0.03125
+        },
+        "ensemble": {
+          "sentiment": "negative",
+          "confidence": 0.946,
+          "vote_distribution": {
+            "positive": 0,
+            "negative": 0.946,
+            "neutral": 0.054
+          }
+        },
+        "id": 22
+      },
+      {
+        "text": "We need clearer guidance on the grandfathering provisions. Existing contracts signed before the effe...",
+        "length": 156,
+        "vader": {
+          "positive": 0.193,
+          "negative": 0.0,
+          "neutral": 0.807,
+          "compound": 0.5849
+        },
+        "textblob": {
+          "polarity": 0.36818181818181817,
+          "subjectivity": 0.6272727272727273,
+          "sentiment": "positive",
+          "confidence": 0.36818181818181817
+        },
+        "ensemble": {
+          "sentiment": "positive",
+          "confidence": 1.0,
+          "vote_distribution": {
+            "positive": 1.0,
+            "negative": 0,
+            "neutral": 0
+          }
+        },
+        "id": 23
+      },
+      {
+        "text": "The training and certification requirements are reasonable and will help raise industry standards. T...",
+        "length": 162,
+        "vader": {
+          "positive": 0.259,
+          "negative": 0.0,
+          "neutral": 0.741,
+          "compound": 0.7425
+        },
+        "textblob": {
+          "polarity": 0.2,
+          "subjectivity": 0.35,
+          "sentiment": "positive",
+          "confidence": 0.2
+        },
+        "ensemble": {
+          "sentiment": "positive",
+          "confidence": 1.0,
+          "vote_distribution": {
+            "positive": 1.0,
+            "negative": 0,
+            "neutral": 0
+          }
+        },
+        "id": 24
+      },
+      {
+        "text": "Cost implications for technology upgrades are significant. Consider providing tax incentives or subs...",
+        "length": 160,
+        "vader": {
+          "positive": 0.286,
+          "negative": 0.0,
+          "neutral": 0.714,
+          "compound": 0.7003
+        },
+        "textblob": {
+          "polarity": 0.1875,
+          "subjectivity": 0.6875,
+          "sentiment": "positive",
+          "confidence": 0.1875
+        },
+        "ensemble": {
+          "sentiment": "positive",
+          "confidence": 1.0,
+          "vote_distribution": {
+            "positive": 1.0,
+            "negative": 0,
+            "neutral": 0
+          }
+        },
+        "id": 25
+      },
+      {
+        "text": "The consultation process has been thorough and transparent. Most of our industry concerns have been ...",
+        "length": 132,
+        "vader": {
+          "positive": 0.0,
+          "negative": 0.0,
+          "neutral": 1.0,
+          "compound": 0.0
+        },
+        "textblob": {
+          "polarity": 0.5,
+          "subjectivity": 0.5,
+          "sentiment": "positive",
+          "confidence": 0.5
+        },
+        "ensemble": {
+          "sentiment": "positive",
+          "confidence": 0.833,
+          "vote_distribution": {
+            "positive": 0.833,
+            "negative": 0,
+            "neutral": 0.167
+          }
+        },
+        "id": 26
+      },
+      {
+        "text": "The proposed monitoring and evaluation framework is comprehensive. However, the reporting burden on ...",
+        "length": 137,
+        "vader": {
+          "positive": 0.101,
+          "negative": 0.146,
+          "neutral": 0.754,
+          "compound": -0.2263
+        },
+        "textblob": {
+          "polarity": -0.25,
+          "subjectivity": 1.0,
+          "sentiment": "negative",
+          "confidence": 0.25
+        },
+        "ensemble": {
+          "sentiment": "negative",
+          "confidence": 1.0,
+          "vote_distribution": {
+            "positive": 0,
+            "negative": 1.0,
+            "neutral": 0
+          }
+        },
+        "id": 27
+      },
+      {
+        "text": "Risk-based approach to enforcement is commendable. This will allow regulatory resources to be focuse...",
+        "length": 129,
+        "vader": {
+          "positive": 0.209,
+          "negative": 0.0,
+          "neutral": 0.791,
+          "compound": 0.5423
+        },
+        "textblob": {
+          "polarity": 0.5,
+          "subjectivity": 0.5,
+          "sentiment": "positive",
+          "confidence": 0.5
+        },
+        "ensemble": {
+          "sentiment": "positive",
+          "confidence": 1.0,
+          "vote_distribution": {
+            "positive": 1.0,
+            "negative": 0,
+            "neutral": 0
+          }
+        },
+        "id": 28
+      },
+      {
+        "text": "The international alignment aspects are excellent. This will help our companies compete more effecti...",
+        "length": 123,
+        "vader": {
+          "positive": 0.407,
+          "negative": 0.0,
+          "neutral": 0.593,
+          "compound": 0.8622
+        },
+        "textblob": {
+          "polarity": 0.375,
+          "subjectivity": 0.375,
+          "sentiment": "positive",
+          "confidence": 0.375
+        },
+        "ensemble": {
+          "sentiment": "positive",
+          "confidence": 1.0,
+          "vote_distribution": {
+            "positive": 1.0,
+            "negative": 0,
+            "neutral": 0
+          }
+        },
+        "id": 29
+      }
+    ],
+    "overall_statistics": {
+      "total_comments": 30,
+      "average_length": 158.1,
+      "sentiment_distribution": {
+        "vader": {
+          "negative": {
+            "count": 7,
+            "percentage": 23.33
+          },
+          "neutral": {
+            "count": 3,
+            "percentage": 10.0
+          },
+          "positive": {
+            "count": 20,
+            "percentage": 66.67
+          }
+        },
+        "textblob": {
+          "negative": {
+            "count": 4,
+            "percentage": 13.33
+          },
+          "neutral": {
+            "count": 9,
+            "percentage": 30.0
+          },
+          "positive": {
+            "count": 17,
+            "percentage": 56.67
+          }
+        },
+        "ensemble": {
+          "negative": {
+            "count": 7,
+            "percentage": 23.33
+          },
+          "neutral": {
+            "count": 1,
+            "percentage": 3.33
+          },
+          "positive": {
+            "count": 22,
+            "percentage": 73.33
+          }
+        }
+      }
+    }
+  },
+  "summarization": {
+    "individual_summaries": [
+      {
+        "original_length": 243,
+        "extractive_summary": "However, I believe the timeline for implementation is too aggressive. Small businesses will need at least 18 months to adapt to these new requirements.",
+        "abstractive_summary": "However, I believe the timeline for implementation is too aggressive. Small businesses will need at least 18 months to adapt to these new requirements.",
+        "key_sentences": [
+          "The proposed amendments to the compliance framework are comprehensive and well-thought-out.",
+          "However, I believe the timeline for implementation is too aggressive."
+        ],
+        "compression_ratio": 0.621,
+        "id": 0,
+        "original_text": "The proposed amendments to the compliance framework are comprehensive and well-thought-out. However,..."
+      },
+      {
+        "original_length": 197,
+        "extractive_summary": "I strongly support this amendment as it provides much-needed clarity on data protection requirements. The technical specifications are clear and should help reduce compliance costs in the long run.",
+        "abstractive_summary": "I strongly support this amendment as it provides much-needed clarity on data protection requirements. The technical specifications are clear and should help reduce compliance costs in the long run.",
+        "key_sentences": [
+          "I strongly support this amendment as it provides much-needed clarity on data protection requirements.",
+          "The technical specifications are clear and should help reduce compliance costs in the long run."
+        ],
+        "compression_ratio": 1.0,
+        "id": 1,
+        "original_text": "I strongly support this amendment as it provides much-needed clarity on data protection requirements..."
+      },
+      {
+        "original_length": 180,
+        "extractive_summary": "The financial impact of these changes has not been adequately assessed. The cost burden on SMEs could be devastating, particularly the mandatory audit requirements every two years.",
+        "abstractive_summary": "The financial impact of these changes has not been adequately assessed. The cost burden on SMEs could be devastating, particularly the mandatory audit requirements every two years.",
+        "key_sentences": [
+          "The financial impact of these changes has not been adequately assessed.",
+          "The cost burden on SMEs could be devastating, particularly the mandatory audit requirements every two years."
+        ],
+        "compression_ratio": 1.0,
+        "id": 2,
+        "original_text": "The financial impact of these changes has not been adequately assessed. The cost burden on SMEs coul..."
+      },
+      {
+        "original_length": 172,
+        "extractive_summary": "This modernization of the regulatory framework is long overdue. The digital-first approach will streamline processes and reduce administrative burden.",
+        "abstractive_summary": "This modernization of the regulatory framework is long overdue. The digital-first approach will streamline processes and reduce administrative burden.",
+        "key_sentences": [
+          "Excellent initiative!",
+          "This modernization of the regulatory framework is long overdue."
+        ],
+        "compression_ratio": 0.872,
+        "id": 3,
+        "original_text": "Excellent initiative! This modernization of the regulatory framework is long overdue. The digital-fi..."
+      },
+      {
+        "original_length": 177,
+        "extractive_summary": "While I appreciate the intent behind these amendments, the proposed penalty structure seems disproportionate. A more graduated approach to enforcement would be more appropriate.",
+        "abstractive_summary": "While I appreciate the intent behind these amendments, the proposed penalty structure seems disproportionate. A more graduated approach to enforcement would be more appropriate.",
+        "key_sentences": [
+          "While I appreciate the intent behind these amendments, the proposed penalty structure seems disproportionate.",
+          "A more graduated approach to enforcement would be more appropriate."
+        ],
+        "compression_ratio": 1.0,
+        "id": 4,
+        "original_text": "While I appreciate the intent behind these amendments, the proposed penalty structure seems dispropo..."
+      },
+      {
+        "original_length": 156,
+        "extractive_summary": "The consultation period has been insufficient. Such major regulatory changes require extensive industry input and at least 6 months for proper consultation.",
+        "abstractive_summary": "The consultation period has been insufficient. Such major regulatory changes require extensive industry input and at least 6 months for proper consultation.",
+        "key_sentences": [
+          "The consultation period has been insufficient.",
+          "Such major regulatory changes require extensive industry input and at least 6 months for proper consultation."
+        ],
+        "compression_ratio": 1.0,
+        "id": 5,
+        "original_text": "The consultation period has been insufficient. Such major regulatory changes require extensive indus..."
+      },
+      {
+        "original_length": 157,
+        "extractive_summary": "I commend the government for taking stakeholder feedback seriously. The revised draft addresses most of our earlier concerns about implementation complexity.",
+        "abstractive_summary": "I commend the government for taking stakeholder feedback seriously. The revised draft addresses most of our earlier concerns about implementation complexity.",
+        "key_sentences": [
+          "I commend the government for taking stakeholder feedback seriously.",
+          "The revised draft addresses most of our earlier concerns about implementation complexity."
+        ],
+        "compression_ratio": 1.0,
+        "id": 6,
+        "original_text": "I commend the government for taking stakeholder feedback seriously. The revised draft addresses most..."
+      },
+      {
+        "original_length": 160,
+        "extractive_summary": "The new reporting requirements are overly complex and will create significant administrative burden. Please consider simplifying the quarterly reporting format.",
+        "abstractive_summary": "The new reporting requirements are overly complex and will create significant administrative burden. Please consider simplifying the quarterly reporting format.",
+        "key_sentences": [
+          "The new reporting requirements are overly complex and will create significant administrative burden.",
+          "Please consider simplifying the quarterly reporting format."
+        ],
+        "compression_ratio": 1.0,
+        "id": 7,
+        "original_text": "The new reporting requirements are overly complex and will create significant administrative burden...."
+      },
+      {
+        "original_length": 142,
+        "extractive_summary": "This regulation strikes the right balance between necessary oversight and business flexibility. The phase-in approach is particularly welcome.",
+        "abstractive_summary": "This regulation strikes the right balance between necessary oversight and business flexibility. The phase-in approach is particularly welcome.",
+        "key_sentences": [
+          "This regulation strikes the right balance between necessary oversight and business flexibility.",
+          "The phase-in approach is particularly welcome."
+        ],
+        "compression_ratio": 1.0,
+        "id": 8,
+        "original_text": "This regulation strikes the right balance between necessary oversight and business flexibility. The ..."
+      },
+      {
+        "original_length": 157,
+        "extractive_summary": "The proposed changes to section 12.3 regarding data retention are unclear. We need more specific guidance on what constitutes reasonable retention periods.",
+        "abstractive_summary": "The proposed changes to section 12.3 regarding data retention are unclear. We need more specific guidance on what constitutes reasonable retention periods.",
+        "key_sentences": [
+          "The proposed changes to section 12.3 regarding data retention are unclear.",
+          "We need more specific guidance on what constitutes reasonable retention periods."
+        ],
+        "compression_ratio": 0.987,
+        "id": 9,
+        "original_text": "The proposed changes to section 12.3 regarding data retention are unclear. We need more specific gui..."
+      },
+      {
+        "original_length": 171,
+        "extractive_summary": "As a legal practitioner, I find the amendment comprehensive but the language in clause 15(b) is ambiguous and may lead to different interpretations by various authorities.",
+        "abstractive_summary": "As a legal practitioner, I find the amendment comprehensive but the language in clause 15(b) is ambiguous and may lead to different interpretations by various authorities.",
+        "key_sentences": [
+          "As a legal practitioner, I find the amendment comprehensive but the language in clause 15(b) is ambiguous and may lead to different interpretations by various authorities."
+        ],
+        "compression_ratio": 1.0,
+        "id": 10,
+        "original_text": "As a legal practitioner, I find the amendment comprehensive but the language in clause 15(b) is ambi..."
+      },
+      {
+        "original_length": 140,
+        "extractive_summary": "The cost-benefit analysis appears flawed. The estimated compliance costs are significantly underestimated based on our internal assessments.",
+        "abstractive_summary": "The cost-benefit analysis appears flawed. The estimated compliance costs are significantly underestimated based on our internal assessments.",
+        "key_sentences": [
+          "The cost-benefit analysis appears flawed.",
+          "The estimated compliance costs are significantly underestimated based on our internal assessments."
+        ],
+        "compression_ratio": 1.0,
+        "id": 11,
+        "original_text": "The cost-benefit analysis appears flawed. The estimated compliance costs are significantly underesti..."
+      },
+      {
+        "original_length": 181,
+        "extractive_summary": "We support the overall direction but request reconsideration of the mandatory training requirements. The current proposal would require significant workforce development investment.",
+        "abstractive_summary": "We support the overall direction but request reconsideration of the mandatory training requirements. The current proposal would require significant workforce development investment.",
+        "key_sentences": [
+          "We support the overall direction but request reconsideration of the mandatory training requirements.",
+          "The current proposal would require significant workforce development investment."
+        ],
+        "compression_ratio": 1.0,
+        "id": 12,
+        "original_text": "We support the overall direction but request reconsideration of the mandatory training requirements...."
+      },
+      {
+        "original_length": 158,
+        "extractive_summary": "The digital transformation aspects are commendable. However, the cybersecurity requirements need to be more specific and aligned with international standards.",
+        "abstractive_summary": "The digital transformation aspects are commendable. However, the cybersecurity requirements need to be more specific and aligned with international standards.",
+        "key_sentences": [
+          "The digital transformation aspects are commendable.",
+          "However, the cybersecurity requirements need to be more specific and aligned with international standards."
+        ],
+        "compression_ratio": 1.0,
+        "id": 13,
+        "original_text": "The digital transformation aspects are commendable. However, the cybersecurity requirements need to ..."
+      },
+      {
+        "original_length": 149,
+        "extractive_summary": "This regulation will level the playing field for all market participants. The standardized approach to compliance is exactly what the industry needs.",
+        "abstractive_summary": "This regulation will level the playing field for all market participants. The standardized approach to compliance is exactly what the industry needs.",
+        "key_sentences": [
+          "This regulation will level the playing field for all market participants.",
+          "The standardized approach to compliance is exactly what the industry needs."
+        ],
+        "compression_ratio": 1.0,
+        "id": 14,
+        "original_text": "This regulation will level the playing field for all market participants. The standardized approach ..."
+      },
+      {
+        "original_length": 143,
+        "extractive_summary": "The implementation timeline conflicts with our financial year-end reporting. Please consider extending the effective date by at least 3 months.",
+        "abstractive_summary": "The implementation timeline conflicts with our financial year-end reporting. Please consider extending the effective date by at least 3 months.",
+        "key_sentences": [
+          "The implementation timeline conflicts with our financial year-end reporting.",
+          "Please consider extending the effective date by at least 3 months."
+        ],
+        "compression_ratio": 1.0,
+        "id": 15,
+        "original_text": "The implementation timeline conflicts with our financial year-end reporting. Please consider extendi..."
+      },
+      {
+        "original_length": 153,
+        "extractive_summary": "While supportive of the goals, the proposed audit frequency is excessive. Annual audits would be more reasonable than the proposed bi-annual requirement.",
+        "abstractive_summary": "While supportive of the goals, the proposed audit frequency is excessive. Annual audits would be more reasonable than the proposed bi-annual requirement.",
+        "key_sentences": [
+          "While supportive of the goals, the proposed audit frequency is excessive.",
+          "Annual audits would be more reasonable than the proposed bi-annual requirement."
+        ],
+        "compression_ratio": 1.0,
+        "id": 16,
+        "original_text": "While supportive of the goals, the proposed audit frequency is excessive. Annual audits would be mor..."
+      },
+      {
+        "original_length": 158,
+        "extractive_summary": "The exemption criteria for small entities are well-crafted and recognize the different capacity levels across organizations. Thank you for this consideration.",
+        "abstractive_summary": "The exemption criteria for small entities are well-crafted and recognize the different capacity levels across organizations. Thank you for this consideration.",
+        "key_sentences": [
+          "The exemption criteria for small entities are well-crafted and recognize the different capacity levels across organizations.",
+          "Thank you for this consideration."
+        ],
+        "compression_ratio": 1.0,
+        "id": 17,
+        "original_text": "The exemption criteria for small entities are well-crafted and recognize the different capacity leve..."
+      },
+      {
+        "original_length": 132,
+        "extractive_summary": "The penalty provisions lack proportionality. First-time offenders should receive warnings rather than immediate financial penalties.",
+        "abstractive_summary": "The penalty provisions lack proportionality. First-time offenders should receive warnings rather than immediate financial penalties.",
+        "key_sentences": [
+          "The penalty provisions lack proportionality.",
+          "First-time offenders should receive warnings rather than immediate financial penalties."
+        ],
+        "compression_ratio": 1.0,
+        "id": 18,
+        "original_text": "The penalty provisions lack proportionality. First-time offenders should receive warnings rather tha..."
+      },
+      {
+        "original_length": 162,
+        "extractive_summary": "I appreciate the efforts to modernize but the proposed system lacks interoperability with existing platforms. This will create significant integration challenges.",
+        "abstractive_summary": "I appreciate the efforts to modernize but the proposed system lacks interoperability with existing platforms. This will create significant integration challenges.",
+        "key_sentences": [
+          "I appreciate the efforts to modernize but the proposed system lacks interoperability with existing platforms.",
+          "This will create significant integration challenges."
+        ],
+        "compression_ratio": 1.0,
+        "id": 19,
+        "original_text": "I appreciate the efforts to modernize but the proposed system lacks interoperability with existing p..."
+      },
+      {
+        "original_length": 163,
+        "extractive_summary": "The regulatory impact assessment understates the operational challenges. Implementation will require substantial process reengineering across multiple departments.",
+        "abstractive_summary": "The regulatory impact assessment understates the operational challenges. Implementation will require substantial process reengineering across multiple departments.",
+        "key_sentences": [
+          "The regulatory impact assessment understates the operational challenges.",
+          "Implementation will require substantial process reengineering across multiple departments."
+        ],
+        "compression_ratio": 1.0,
+        "id": 20,
+        "original_text": "The regulatory impact assessment understates the operational challenges. Implementation will require..."
+      },
+      {
+        "original_length": 147,
+        "extractive_summary": "Excellent work on addressing environmental considerations. The sustainability reporting requirements align perfectly with our corporate objectives.",
+        "abstractive_summary": "Excellent work on addressing environmental considerations. The sustainability reporting requirements align perfectly with our corporate objectives.",
+        "key_sentences": [
+          "Excellent work on addressing environmental considerations.",
+          "The sustainability reporting requirements align perfectly with our corporate objectives."
+        ],
+        "compression_ratio": 1.0,
+        "id": 21,
+        "original_text": "Excellent work on addressing environmental considerations. The sustainability reporting requirements..."
+      },
+      {
+        "original_length": 146,
+        "extractive_summary": "The proposed changes to dispute resolution mechanisms are problematic. The current arbitration process works well and doesnt need major overhaul.",
+        "abstractive_summary": "The proposed changes to dispute resolution mechanisms are problematic. The current arbitration process works well and doesnt need major overhaul.",
+        "key_sentences": [
+          "The proposed changes to dispute resolution mechanisms are problematic.",
+          "The current arbitration process works well and doesnt need major overhaul."
+        ],
+        "compression_ratio": 0.993,
+        "id": 22,
+        "original_text": "The proposed changes to dispute resolution mechanisms are problematic. The current arbitration proce..."
+      },
+      {
+        "original_length": 156,
+        "extractive_summary": "We need clearer guidance on the grandfathering provisions. Existing contracts signed before the effective date should be fully exempt from new requirements.",
+        "abstractive_summary": "We need clearer guidance on the grandfathering provisions. Existing contracts signed before the effective date should be fully exempt from new requirements.",
+        "key_sentences": [
+          "We need clearer guidance on the grandfathering provisions.",
+          "Existing contracts signed before the effective date should be fully exempt from new requirements."
+        ],
+        "compression_ratio": 1.0,
+        "id": 23,
+        "original_text": "We need clearer guidance on the grandfathering provisions. Existing contracts signed before the effe..."
+      },
+      {
+        "original_length": 162,
+        "extractive_summary": "The training and certification requirements are reasonable and will help raise industry standards. The phased implementation approach is particularly appreciated.",
+        "abstractive_summary": "The training and certification requirements are reasonable and will help raise industry standards. The phased implementation approach is particularly appreciated.",
+        "key_sentences": [
+          "The training and certification requirements are reasonable and will help raise industry standards.",
+          "The phased implementation approach is particularly appreciated."
+        ],
+        "compression_ratio": 1.0,
+        "id": 24,
+        "original_text": "The training and certification requirements are reasonable and will help raise industry standards. T..."
+      },
+      {
+        "original_length": 160,
+        "extractive_summary": "Cost implications for technology upgrades are significant. Consider providing tax incentives or subsidies to help smaller organizations meet these requirements.",
+        "abstractive_summary": "Cost implications for technology upgrades are significant. Consider providing tax incentives or subsidies to help smaller organizations meet these requirements.",
+        "key_sentences": [
+          "Cost implications for technology upgrades are significant.",
+          "Consider providing tax incentives or subsidies to help smaller organizations meet these requirements."
+        ],
+        "compression_ratio": 1.0,
+        "id": 25,
+        "original_text": "Cost implications for technology upgrades are significant. Consider providing tax incentives or subs..."
+      },
+      {
+        "original_length": 132,
+        "extractive_summary": "The consultation process has been thorough and transparent. Most of our industry concerns have been addressed in this revised draft.",
+        "abstractive_summary": "The consultation process has been thorough and transparent. Most of our industry concerns have been addressed in this revised draft.",
+        "key_sentences": [
+          "The consultation process has been thorough and transparent.",
+          "Most of our industry concerns have been addressed in this revised draft."
+        ],
+        "compression_ratio": 1.0,
+        "id": 26,
+        "original_text": "The consultation process has been thorough and transparent. Most of our industry concerns have been ..."
+      },
+      {
+        "original_length": 137,
+        "extractive_summary": "The proposed monitoring and evaluation framework is comprehensive. However, the reporting burden on regulated entities appears excessive.",
+        "abstractive_summary": "The proposed monitoring and evaluation framework is comprehensive. However, the reporting burden on regulated entities appears excessive.",
+        "key_sentences": [
+          "The proposed monitoring and evaluation framework is comprehensive.",
+          "However, the reporting burden on regulated entities appears excessive."
+        ],
+        "compression_ratio": 1.0,
+        "id": 27,
+        "original_text": "The proposed monitoring and evaluation framework is comprehensive. However, the reporting burden on ..."
+      },
+      {
+        "original_length": 129,
+        "extractive_summary": "Risk-based approach to enforcement is commendable. This will allow regulatory resources to be focused where they are most needed.",
+        "abstractive_summary": "Risk-based approach to enforcement is commendable. This will allow regulatory resources to be focused where they are most needed.",
+        "key_sentences": [
+          "Risk-based approach to enforcement is commendable.",
+          "This will allow regulatory resources to be focused where they are most needed."
+        ],
+        "compression_ratio": 1.0,
+        "id": 28,
+        "original_text": "Risk-based approach to enforcement is commendable. This will allow regulatory resources to be focuse..."
+      },
+      {
+        "original_length": 123,
+        "extractive_summary": "The international alignment aspects are excellent. This will help our companies compete more effectively in global markets.",
+        "abstractive_summary": "The international alignment aspects are excellent. This will help our companies compete more effectively in global markets.",
+        "key_sentences": [
+          "The international alignment aspects are excellent.",
+          "This will help our companies compete more effectively in global markets."
+        ],
+        "compression_ratio": 1.0,
+        "id": 29,
+        "original_text": "The international alignment aspects are excellent. This will help our companies compete more effecti..."
+      }
+    ],
+    "overall_summary": {
+      "overall_summary": "I strongly support this amendment as it provides much-needed clarity on data protection requirements. Such major regulatory changes require extensive industry input and at least 6 months for proper consultation. However, the cybersecurity requirements need to be more specific and aligned with international standards. Existing contracts signed before the effective date should be fully exempt from new requirements. Consider providing tax incentives or subsidies to help smaller organizations meet these requirements.",
+      "key_themes": [
+        {
+          "theme": "requirements",
+          "frequency": 10
+        },
+        {
+          "theme": "proposed",
+          "frequency": 8
+        },
+        {
+          "theme": "approach",
+          "frequency": 6
+        },
+        {
+          "theme": "implementation",
+          "frequency": 5
+        },
+        {
+          "theme": "need",
+          "frequency": 5
+        },
+        {
+          "theme": "reporting",
+          "frequency": 5
+        },
+        {
+          "theme": "compliance",
+          "frequency": 4
+        },
+        {
+          "theme": "help",
+          "frequency": 4
+        },
+        {
+          "theme": "changes",
+          "frequency": 4
+        },
+        {
+          "theme": "burden",
+          "frequency": 4
+        }
+      ],
+      "most_common_concerns": [
+        "The proposed amendments to the compliance framework are comprehensive and well-thought-out.",
+        "The new reporting requirements are overly complex and will create significant administrative burden.",
+        "However, the cybersecurity requirements need to be more specific and aligned with international standards.",
+        "The training and certification requirements are reasonable and will help raise industry standards.",
+        "Small businesses will need at least 18 months to adapt to these new requirements."
+      ],
+      "statistics": {
+        "total_comments": 30,
+        "total_characters": 4769,
+        "average_comment_length": 158.1,
+        "summary_compression_ratio": 0.11
+      }
+    }
+  },
+  "visualizations": {
+    "wordcloud_files": {
+      "basic_wordcloud": "output\\showcase\\wordcloud_econsultation_analysis_-_overall.png",
+      "frequency_chart": "output\\showcase\\frequency_chart_econsultation_analysis_-_top_keywords.png",
+      "sentiment_wordcloud_0": "output\\showcase\\wordcloud_econsultation_analysis_-_sentiment_-_negative.png",
+      "sentiment_wordcloud_1": "output\\showcase\\wordcloud_econsultation_analysis_-_sentiment_-_positive.png",
+      "sentiment_wordcloud_2": "output\\showcase\\wordcloud_econsultation_analysis_-_sentiment_-_neutral.png",
+      "sentiment_frequency_chart": "output\\showcase\\sentiment_frequency_econsultation_analysis_-_keywords_by_sentiment.png"
+    },
+    "word_statistics": {
+      "total_words": 396,
+      "unique_words": 265,
+      "average_word_length": 8.28,
+      "most_common_words": [
+        [
+          "requirements",
+          10
+        ],
+        [
+          "proposed",
+          8
+        ],
+        [
+          "approach",
+          6
+        ],
+        [
+          "implementation",
+          5
+        ],
+        [
+          "need",
+          5
+        ],
+        [
+          "reporting",
+          5
+        ],
+        [
+          "compliance",
+          4
+        ],
+        [
+          "help",
+          4
+        ],
+        [
+          "changes",
+          4
+        ],
+        [
+          "burden",
+          4
+        ]
+      ],
+      "frequency_distribution": {
+        "10": 1,
+        "8": 1,
+        "6": 1,
+        "5": 3,
+        "4": 7,
+        "3": 16,
+        "2": 45,
+        "1": 191
+      },
+      "vocabulary_richness": 0.669
+    }
+  },
+  "category_analysis": {
+    "compliance": {
+      "comment_count": 2,
+      "sentiment_statistics": {
+        "total_comments": 2,
+        "average_length": 167.0,
+        "sentiment_distribution": {
+          "vader": {
+            "positive": {
+              "count": 2,
+              "percentage": 100.0
+            }
+          },
+          "textblob": {
+            "positive": {
+              "count": 2,
+              "percentage": 100.0
+            }
+          },
+          "ensemble": {
+            "positive": {
+              "count": 2,
+              "percentage": 100.0
+            }
+          }
+        }
+      },
+      "summary": {
+        "overall_summary": "We support the overall direction but request reconsideration of the mandatory training requirements. The current proposal would require significant workforce development investment. Annual audits would be more reasonable than the proposed bi-annual requirement.",
+        "key_themes": [
+          {
+            "theme": "would",
+            "frequency": 2
+          },
+          {
+            "theme": "proposed",
+            "frequency": 2
+          },
+          {
+            "theme": "support",
+            "frequency": 1
+          },
+          {
+            "theme": "overall",
+            "frequency": 1
+          },
+          {
+            "theme": "direction",
+            "frequency": 1
+          },
+          {
+            "theme": "request",
+            "frequency": 1
+          },
+          {
+            "theme": "reconsideration",
+            "frequency": 1
+          },
+          {
+            "theme": "mandatory",
+            "frequency": 1
+          },
+          {
+            "theme": "training",
+            "frequency": 1
+          },
+          {
+            "theme": "requirements",
+            "frequency": 1
+          }
+        ],
+        "most_common_concerns": [
+          "We support the overall direction but request reconsideration of the mandatory training requirements.",
+          "The current proposal would require significant workforce development investment.",
+          "While supportive of the goals, the proposed audit frequency is excessive.",
+          "Annual audits would be more reasonable than the proposed bi-annual requirement."
+        ],
+        "statistics": {
+          "total_comments": 2,
+          "total_characters": 335,
+          "average_comment_length": 167.0,
+          "summary_compression_ratio": 0.78
+        }
+      },
+      "word_statistics": {
+        "total_words": 27,
+        "unique_words": 25,
+        "average_word_length": 8.64,
+        "most_common_words": [
+          [
+            "proposed",
+            2
+          ],
+          [
+            "annual",
+            2
+          ],
+          [
+            "support",
+            1
+          ],
+          [
+            "overall",
+            1
+          ],
+          [
+            "direction",
+            1
+          ],
+          [
+            "request",
+            1
+          ],
+          [
+            "reconsideration",
+            1
+          ],
+          [
+            "mandatory",
+            1
+          ],
+          [
+            "training",
+            1
+          ],
+          [
+            "requirements",
+            1
+          ]
+        ],
+        "frequency_distribution": {
+          "2": 2,
+          "1": 23
+        },
+        "vocabulary_richness": 0.926
+      }
+    },
+    "financial": {
+      "comment_count": 2,
+      "sentiment_statistics": {
+        "total_comments": 2,
+        "average_length": 160.0,
+        "sentiment_distribution": {
+          "vader": {
+            "negative": {
+              "count": 2,
+              "percentage": 100.0
+            }
+          },
+          "textblob": {
+            "negative": {
+              "count": 1,
+              "percentage": 50.0
+            },
+            "neutral": {
+              "count": 1,
+              "percentage": 50.0
+            }
+          },
+          "ensemble": {
+            "negative": {
+              "count": 2,
+              "percentage": 100.0
+            }
+          }
+        }
+      },
+      "summary": {
+        "overall_summary": "The financial impact of these changes has not been adequately assessed. The cost burden on SMEs could be devastating, particularly the mandatory audit requirements every two years. The estimated compliance costs are significantly underestimated based on our internal assessments.",
+        "key_themes": [
+          {
+            "theme": "financial",
+            "frequency": 1
+          },
+          {
+            "theme": "impact",
+            "frequency": 1
+          },
+          {
+            "theme": "changes",
+            "frequency": 1
+          },
+          {
+            "theme": "adequately",
+            "frequency": 1
+          },
+          {
+            "theme": "assessed",
+            "frequency": 1
+          },
+          {
+            "theme": "cost",
+            "frequency": 1
+          },
+          {
+            "theme": "burden",
+            "frequency": 1
+          },
+          {
+            "theme": "smes",
+            "frequency": 1
+          },
+          {
+            "theme": "could",
+            "frequency": 1
+          },
+          {
+            "theme": "devastating",
+            "frequency": 1
+          }
+        ],
+        "most_common_concerns": [
+          "The financial impact of these changes has not been adequately assessed.",
+          "The cost burden on SMEs could be devastating, particularly the mandatory audit requirements every two years.",
+          "The cost-benefit analysis appears flawed.",
+          "The estimated compliance costs are significantly underestimated based on our internal assessments."
+        ],
+        "statistics": {
+          "total_comments": 2,
+          "total_characters": 321,
+          "average_comment_length": 160.0,
+          "summary_compression_ratio": 0.87
+        }
+      },
+      "word_statistics": {
+        "total_words": 28,
+        "unique_words": 27,
+        "average_word_length": 8.0,
+        "most_common_words": [
+          [
+            "cost",
+            2
+          ],
+          [
+            "financial",
+            1
+          ],
+          [
+            "impact",
+            1
+          ],
+          [
+            "changes",
+            1
+          ],
+          [
+            "adequately",
+            1
+          ],
+          [
+            "assessed",
+            1
+          ],
+          [
+            "burden",
+            1
+          ],
+          [
+            "smes",
+            1
+          ],
+          [
+            "devastating",
+            1
+          ],
+          [
+            "particularly",
+            1
+          ]
+        ],
+        "frequency_distribution": {
+          "2": 1,
+          "1": 26
+        },
+        "vocabulary_richness": 0.964
+      }
+    },
+    "general": {
+      "comment_count": 8,
+      "sentiment_statistics": {
+        "total_comments": 8,
+        "average_length": 149.5,
+        "sentiment_distribution": {
+          "vader": {
+            "negative": {
+              "count": 1,
+              "percentage": 12.5
+            },
+            "neutral": {
+              "count": 1,
+              "percentage": 12.5
+            },
+            "positive": {
+              "count": 6,
+              "percentage": 75.0
+            }
+          },
+          "textblob": {
+            "negative": {
+              "count": 2,
+              "percentage": 25.0
+            },
+            "neutral": {
+              "count": 2,
+              "percentage": 25.0
+            },
+            "positive": {
+              "count": 4,
+              "percentage": 50.0
+            }
+          },
+          "ensemble": {
+            "negative": {
+              "count": 1,
+              "percentage": 12.5
+            },
+            "positive": {
+              "count": 7,
+              "percentage": 87.5
+            }
+          }
+        }
+      },
+      "summary": {
+        "overall_summary": "The new reporting requirements are overly complex and will create significant administrative burden. However, the cybersecurity requirements need to be more specific and aligned with international standards. Existing contracts signed before the effective date should be fully exempt from new requirements.",
+        "key_themes": [
+          {
+            "theme": "reporting",
+            "frequency": 4
+          },
+          {
+            "theme": "requirements",
+            "frequency": 4
+          },
+          {
+            "theme": "burden",
+            "frequency": 2
+          },
+          {
+            "theme": "aspects",
+            "frequency": 2
+          },
+          {
+            "theme": "however",
+            "frequency": 2
+          },
+          {
+            "theme": "need",
+            "frequency": 2
+          },
+          {
+            "theme": "international",
+            "frequency": 2
+          },
+          {
+            "theme": "entities",
+            "frequency": 2
+          },
+          {
+            "theme": "excellent",
+            "frequency": 2
+          },
+          {
+            "theme": "commend",
+            "frequency": 1
+          }
+        ],
+        "most_common_concerns": [
+          "The new reporting requirements are overly complex and will create significant administrative burden.",
+          "However, the cybersecurity requirements need to be more specific and aligned with international standards.",
+          "The sustainability reporting requirements align perfectly with our corporate objectives.",
+          "Existing contracts signed before the effective date should be fully exempt from new requirements.",
+          "However, the reporting burden on regulated entities appears excessive."
+        ],
+        "statistics": {
+          "total_comments": 8,
+          "total_characters": 1203,
+          "average_comment_length": 149.5,
+          "summary_compression_ratio": 0.25
+        }
+      },
+      "word_statistics": {
+        "total_words": 100,
+        "unique_words": 86,
+        "average_word_length": 8.5,
+        "most_common_words": [
+          [
+            "reporting",
+            4
+          ],
+          [
+            "requirements",
+            4
+          ],
+          [
+            "new",
+            2
+          ],
+          [
+            "burden",
+            2
+          ],
+          [
+            "aspects",
+            2
+          ],
+          [
+            "however",
+            2
+          ],
+          [
+            "need",
+            2
+          ],
+          [
+            "international",
+            2
+          ],
+          [
+            "entities",
+            2
+          ],
+          [
+            "excellent",
+            2
+          ]
+        ],
+        "frequency_distribution": {
+          "4": 2,
+          "2": 8,
+          "1": 76
+        },
+        "vocabulary_richness": 0.86
+      }
+    },
+    "legal": {
+      "comment_count": 2,
+      "sentiment_statistics": {
+        "total_comments": 2,
+        "average_length": 164.0,
+        "sentiment_distribution": {
+          "vader": {
+            "negative": {
+              "count": 1,
+              "percentage": 50.0
+            },
+            "positive": {
+              "count": 1,
+              "percentage": 50.0
+            }
+          },
+          "textblob": {
+            "neutral": {
+              "count": 1,
+              "percentage": 50.0
+            },
+            "positive": {
+              "count": 1,
+              "percentage": 50.0
+            }
+          },
+          "ensemble": {
+            "negative": {
+              "count": 1,
+              "percentage": 50.0
+            },
+            "positive": {
+              "count": 1,
+              "percentage": 50.0
+            }
+          }
+        }
+      },
+      "summary": {
+        "overall_summary": "The proposed changes to section 12.3 regarding data retention are unclear. We need more specific guidance on what constitutes reasonable retention periods. As a legal practitioner, I find the amendment comprehensive but the language in clause 15(b) is ambiguous and may lead to different interpretations by various authorities.",
+        "key_themes": [
+          {
+            "theme": "retention",
+            "frequency": 2
+          },
+          {
+            "theme": "proposed",
+            "frequency": 1
+          },
+          {
+            "theme": "changes",
+            "frequency": 1
+          },
+          {
+            "theme": "section",
+            "frequency": 1
+          },
+          {
+            "theme": "regarding",
+            "frequency": 1
+          },
+          {
+            "theme": "data",
+            "frequency": 1
+          },
+          {
+            "theme": "unclear",
+            "frequency": 1
+          },
+          {
+            "theme": "need",
+            "frequency": 1
+          },
+          {
+            "theme": "specific",
+            "frequency": 1
+          },
+          {
+            "theme": "guidance",
+            "frequency": 1
+          }
+        ],
+        "most_common_concerns": [
+          "The proposed changes to section 12.3 regarding data retention are unclear.",
+          "We need more specific guidance on what constitutes 'reasonable' retention periods.",
+          "As a legal practitioner, I find the amendment comprehensive but the language in clause 15(b) is ambiguous and may lead to different interpretations by various authorities."
+        ],
+        "statistics": {
+          "total_comments": 2,
+          "total_characters": 327,
+          "average_comment_length": 164.0,
+          "summary_compression_ratio": 1.0
+        }
+      },
+      "word_statistics": {
+        "total_words": 25,
+        "unique_words": 24,
+        "average_word_length": 8.12,
+        "most_common_words": [
+          [
+            "retention",
+            2
+          ],
+          [
+            "proposed",
+            1
+          ],
+          [
+            "changes",
+            1
+          ],
+          [
+            "regarding",
+            1
+          ],
+          [
+            "data",
+            1
+          ],
+          [
+            "unclear",
+            1
+          ],
+          [
+            "need",
+            1
+          ],
+          [
+            "specific",
+            1
+          ],
+          [
+            "guidance",
+            1
+          ],
+          [
+            "constitutes",
+            1
+          ]
+        ],
+        "frequency_distribution": {
+          "2": 1,
+          "1": 23
+        },
+        "vocabulary_richness": 0.96
+      }
+    },
+    "procedure": {
+      "comment_count": 9,
+      "sentiment_statistics": {
+        "total_comments": 9,
+        "average_length": 152.44444444444446,
+        "sentiment_distribution": {
+          "vader": {
+            "negative": {
+              "count": 2,
+              "percentage": 22.22
+            },
+            "neutral": {
+              "count": 1,
+              "percentage": 11.11
+            },
+            "positive": {
+              "count": 6,
+              "percentage": 66.67
+            }
+          },
+          "textblob": {
+            "neutral": {
+              "count": 2,
+              "percentage": 22.22
+            },
+            "positive": {
+              "count": 7,
+              "percentage": 77.78
+            }
+          },
+          "ensemble": {
+            "negative": {
+              "count": 1,
+              "percentage": 11.11
+            },
+            "positive": {
+              "count": 8,
+              "percentage": 88.89
+            }
+          }
+        }
+      },
+      "summary": {
+        "overall_summary": "This regulation strikes the right balance between necessary oversight and business flexibility. Most of our industry concerns have been addressed in this revised draft. This will allow regulatory resources to be focused where they are most needed.",
+        "key_themes": [
+          {
+            "theme": "approach",
+            "frequency": 6
+          },
+          {
+            "theme": "regulatory",
+            "frequency": 3
+          },
+          {
+            "theme": "industry",
+            "frequency": 3
+          },
+          {
+            "theme": "process",
+            "frequency": 3
+          },
+          {
+            "theme": "proposed",
+            "frequency": 2
+          },
+          {
+            "theme": "enforcement",
+            "frequency": 2
+          },
+          {
+            "theme": "regulation",
+            "frequency": 2
+          },
+          {
+            "theme": "particularly",
+            "frequency": 2
+          },
+          {
+            "theme": "implementation",
+            "frequency": 2
+          },
+          {
+            "theme": "excellent",
+            "frequency": 1
+          }
+        ],
+        "most_common_concerns": [
+          "The standardized approach to compliance is exactly what the industry needs.",
+          "The digital-first approach will streamline processes and reduce administrative burden.",
+          "The phased implementation approach is particularly appreciated.",
+          "Risk-based approach to enforcement is commendable.",
+          "A more graduated approach to enforcement would be more appropriate."
+        ],
+        "statistics": {
+          "total_comments": 9,
+          "total_characters": 1379,
+          "average_comment_length": 152.44,
+          "summary_compression_ratio": 0.18
+        }
+      },
+      "word_statistics": {
+        "total_words": 111,
+        "unique_words": 95,
+        "average_word_length": 8.38,
+        "most_common_words": [
+          [
+            "approach",
+            6
+          ],
+          [
+            "regulatory",
+            3
+          ],
+          [
+            "industry",
+            3
+          ],
+          [
+            "process",
+            3
+          ],
+          [
+            "proposed",
+            2
+          ],
+          [
+            "enforcement",
+            2
+          ],
+          [
+            "regulation",
+            2
+          ],
+          [
+            "particularly",
+            2
+          ],
+          [
+            "implementation",
+            2
+          ],
+          [
+            "excellent",
+            1
+          ]
+        ],
+        "frequency_distribution": {
+          "6": 1,
+          "3": 3,
+          "2": 5,
+          "1": 86
+        },
+        "vocabulary_richness": 0.856
+      }
+    },
+    "technical": {
+      "comment_count": 3,
+      "sentiment_statistics": {
+        "total_comments": 3,
+        "average_length": 173.0,
+        "sentiment_distribution": {
+          "vader": {
+            "positive": {
+              "count": 3,
+              "percentage": 100.0
+            }
+          },
+          "textblob": {
+            "positive": {
+              "count": 3,
+              "percentage": 100.0
+            }
+          },
+          "ensemble": {
+            "positive": {
+              "count": 3,
+              "percentage": 100.0
+            }
+          }
+        }
+      },
+      "summary": {
+        "overall_summary": "I strongly support this amendment as it provides much-needed clarity on data protection requirements. Cost implications for technology upgrades are significant. Consider providing tax incentives or subsidies to help smaller organizations meet these requirements.",
+        "key_themes": [
+          {
+            "theme": "requirements",
+            "frequency": 2
+          },
+          {
+            "theme": "help",
+            "frequency": 2
+          },
+          {
+            "theme": "significant",
+            "frequency": 2
+          },
+          {
+            "theme": "strongly",
+            "frequency": 1
+          },
+          {
+            "theme": "support",
+            "frequency": 1
+          },
+          {
+            "theme": "amendment",
+            "frequency": 1
+          },
+          {
+            "theme": "provides",
+            "frequency": 1
+          },
+          {
+            "theme": "clarity",
+            "frequency": 1
+          },
+          {
+            "theme": "data",
+            "frequency": 1
+          },
+          {
+            "theme": "protection",
+            "frequency": 1
+          }
+        ],
+        "most_common_concerns": [
+          "Consider providing tax incentives or subsidies to help smaller organizations meet these requirements.",
+          "I strongly support this amendment as it provides much-needed clarity on data protection requirements.",
+          "The technical specifications are clear and should help reduce compliance costs in the long run.",
+          "I appreciate the efforts to modernize but the proposed system lacks interoperability with existing platforms.",
+          "Cost implications for technology upgrades are significant."
+        ],
+        "statistics": {
+          "total_comments": 3,
+          "total_characters": 521,
+          "average_comment_length": 173.0,
+          "summary_compression_ratio": 0.5
+        }
+      },
+      "word_statistics": {
+        "total_words": 45,
+        "unique_words": 42,
+        "average_word_length": 7.98,
+        "most_common_words": [
+          [
+            "requirements",
+            2
+          ],
+          [
+            "help",
+            2
+          ],
+          [
+            "significant",
+            2
+          ],
+          [
+            "strongly",
+            1
+          ],
+          [
+            "support",
+            1
+          ],
+          [
+            "provides",
+            1
+          ],
+          [
+            "needed",
+            1
+          ],
+          [
+            "clarity",
+            1
+          ],
+          [
+            "data",
+            1
+          ],
+          [
+            "protection",
+            1
+          ]
+        ],
+        "frequency_distribution": {
+          "2": 3,
+          "1": 39
+        },
+        "vocabulary_richness": 0.933
+      }
+    },
+    "timeline": {
+      "comment_count": 4,
+      "sentiment_statistics": {
+        "total_comments": 4,
+        "average_length": 168.5,
+        "sentiment_distribution": {
+          "vader": {
+            "negative": {
+              "count": 1,
+              "percentage": 25.0
+            },
+            "neutral": {
+              "count": 1,
+              "percentage": 25.0
+            },
+            "positive": {
+              "count": 2,
+              "percentage": 50.0
+            }
+          },
+          "textblob": {
+            "negative": {
+              "count": 1,
+              "percentage": 25.0
+            },
+            "neutral": {
+              "count": 3,
+              "percentage": 75.0
+            }
+          },
+          "ensemble": {
+            "negative": {
+              "count": 2,
+              "percentage": 50.0
+            },
+            "neutral": {
+              "count": 1,
+              "percentage": 25.0
+            },
+            "positive": {
+              "count": 1,
+              "percentage": 25.0
+            }
+          }
+        }
+      },
+      "summary": {
+        "overall_summary": "However, I believe the timeline for implementation is too aggressive. Such major regulatory changes require extensive industry input and at least 6 months for proper consultation. First-time offenders should receive warnings rather than immediate financial penalties.",
+        "key_themes": [
+          {
+            "theme": "least",
+            "frequency": 3
+          },
+          {
+            "theme": "months",
+            "frequency": 3
+          },
+          {
+            "theme": "timeline",
+            "frequency": 2
+          },
+          {
+            "theme": "implementation",
+            "frequency": 2
+          },
+          {
+            "theme": "consultation",
+            "frequency": 2
+          },
+          {
+            "theme": "financial",
+            "frequency": 2
+          },
+          {
+            "theme": "proposed",
+            "frequency": 1
+          },
+          {
+            "theme": "amendments",
+            "frequency": 1
+          },
+          {
+            "theme": "compliance",
+            "frequency": 1
+          },
+          {
+            "theme": "framework",
+            "frequency": 1
+          }
+        ],
+        "most_common_concerns": [
+          "Such major regulatory changes require extensive industry input and at least 6 months for proper consultation.",
+          "The implementation timeline conflicts with our financial year-end reporting.",
+          "Small businesses will need at least 18 months to adapt to these new requirements.",
+          "First-time offenders should receive warnings rather than immediate financial penalties.",
+          "Please consider extending the effective date by at least 3 months."
+        ],
+        "statistics": {
+          "total_comments": 4,
+          "total_characters": 677,
+          "average_comment_length": 168.5,
+          "summary_compression_ratio": 0.39
+        }
+      },
+      "word_statistics": {
+        "total_words": 60,
+        "unique_words": 52,
+        "average_word_length": 7.63,
+        "most_common_words": [
+          [
+            "least",
+            3
+          ],
+          [
+            "months",
+            3
+          ],
+          [
+            "timeline",
+            2
+          ],
+          [
+            "implementation",
+            2
+          ],
+          [
+            "consultation",
+            2
+          ],
+          [
+            "financial",
+            2
+          ],
+          [
+            "proposed",
+            1
+          ],
+          [
+            "amendments",
+            1
+          ],
+          [
+            "compliance",
+            1
+          ],
+          [
+            "framework",
+            1
+          ]
+        ],
+        "frequency_distribution": {
+          "3": 2,
+          "2": 4,
+          "1": 46
+        },
+        "vocabulary_richness": 0.867
+      }
+    }
+  },
+  "insights_and_recommendations": {
+    "key_findings": [
+      "Overall sentiment is predominantly positive (73.33% of comments)"
+    ],
+    "sentiment_insights": [
+      "Strong positive sentiment (73.33%) suggests good stakeholder approval"
+    ],
+    "content_insights": [
+      "Top discussion themes: requirements, proposed, approach, implementation, need",
+      "Category 'financial' has the highest negative sentiment (100.0%)"
+    ],
+    "recommendations": [
+      "Focus attention on issues in the 'financial' category",
+      "Low comment volume - consider extending consultation period or broader outreach",
+      "Use the generated summaries to identify common themes and concerns",
+      "Review individual high-impact comments identified through sentiment analysis",
+      "Consider the word cloud visualizations to understand stakeholder priorities"
+    ]
+  },
+  "data_processing": {
+    "file_path": "examples/sample_consultation_comments.csv",
+    "processing_timestamp": "2025-10-06T14:58:55.544791",
+    "validation_report": {
+      "original_rows": 30,
+      "original_columns": 6,
+      "issues_found": [],
+      "cleaning_actions": [],
+      "final_rows": 30,
+      "final_columns": 6
+    },
+    "metadata": {
+      "total_comments": 30,
+      "columns": [
+        "id",
+        "comment",
+        "timestamp",
+        "category",
+        "stakeholder",
+        "rating"
+      ],
+      "comment_stats": {
+        "min_length": "123",
+        "max_length": "243",
+        "avg_length": 158.1,
+        "median_length": 157.0
+      },
+      "category_distribution": {
+        "procedure": 9,
+        "general": 8,
+        "timeline": 4,
+        "technical": 3,
+        "financial": 2,
+        "legal": 2,
+        "compliance": 2
+      },
+      "timestamp_range": {
+        "earliest": "2024-01-15 10:30:00",
+        "latest": "2024-01-29 15:00:00",
+        "span_days": 14
+      },
+      "unique_stakeholders": 30,
+      "top_stakeholders": {
+        "ABC Manufacturing Ltd": 1,
+        "Data Solutions Inc": 1,
+        "Small Business Association": 1,
+        "TechCorp Solutions": 1,
+        "Legal Advisory Group": 1
+      }
+    },
+    "success": true
+  },
+  "source_file": "examples/sample_consultation_comments.csv"
+}

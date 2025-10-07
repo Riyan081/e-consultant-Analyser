@@ -1,0 +1,30 @@
+============================================================
+eConsultation Analysis Report Summary
+============================================================
+
+Total Comments Analyzed: 10
+Analysis Date: 2025-10-06T14:41:57.785157
+Source File: test_comments.csv
+
+SENTIMENT ANALYSIS SUMMARY
+------------------------------
+Negative: 3 comments (30.0%)
+Positive: 7 comments (70.0%)
+
+KEY FINDINGS
+---------------
+• Overall sentiment is predominantly positive (70.0% of comments)
+
+RECOMMENDATIONS
+------------------
+• Focus attention on issues in the 'financial' category
+• Low comment volume - consider extending consultation period or broader outreach
+• Use the generated summaries to identify common themes and concerns
+• Review individual high-impact comments identified through sentiment analysis
+• Consider the word cloud visualizations to understand stakeholder priorities
+
+OVERALL SUMMARY
+-----------------
+I think this is a great idea and will help everyone in the community Im not sure about the cost implications of this proposal The timeline seems reasonable but could use some adjustments Excellent work! This addresses all our main concerns I have serious reservations about the implementation plan This is exactly what we needed to solve the problem The technical requirements are too complex for small businesses I appreciate the effort put into this consultation process More time is needed to properly evaluate the impacts Overall supportive but would like some minor modifications
+
+============================================================

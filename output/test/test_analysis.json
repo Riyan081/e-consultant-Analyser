@@ -1,0 +1,319 @@
+{
+  "total_comments": 5,
+  "analysis_timestamp": "2025-10-06T14:32:48.586023",
+  "sentiment_analysis": {
+    "individual_results": [
+      {
+        "text": "This proposal is excellent and will benefit everyone in the community.",
+        "length": 70,
+        "vader": {
+          "positive": 0.427,
+          "negative": 0.0,
+          "neutral": 0.573,
+          "compound": 0.7717
+        },
+        "textblob": {
+          "polarity": 1.0,
+          "subjectivity": 1.0,
+          "sentiment": "positive",
+          "confidence": 1.0
+        },
+        "ensemble": {
+          "sentiment": "positive",
+          "confidence": 1.0,
+          "vote_distribution": {
+            "positive": 1.0,
+            "negative": 0,
+            "neutral": 0
+          }
+        },
+        "id": 0
+      },
+      {
+        "text": "I have serious concerns about the implementation cost and timeline.",
+        "length": 67,
+        "vader": {
+          "positive": 0.0,
+          "negative": 0.126,
+          "neutral": 0.874,
+          "compound": -0.0772
+        },
+        "textblob": {
+          "polarity": -0.3333333333333333,
+          "subjectivity": 0.6666666666666666,
+          "sentiment": "negative",
+          "confidence": 0.3333333333333333
+        },
+        "ensemble": {
+          "sentiment": "negative",
+          "confidence": 1.0,
+          "vote_distribution": {
+            "positive": 0,
+            "negative": 1.0,
+            "neutral": 0
+          }
+        },
+        "id": 1
+      },
+      {
+        "text": "The approach seems reasonable and well-balanced overall.",
+        "length": 56,
+        "vader": {
+          "positive": 0.0,
+          "negative": 0.0,
+          "neutral": 1.0,
+          "compound": 0.0
+        },
+        "textblob": {
+          "polarity": 0.1,
+          "subjectivity": 0.3,
+          "sentiment": "neutral",
+          "confidence": 0.1
+        },
+        "ensemble": {
+          "sentiment": "neutral",
+          "confidence": 1.0,
+          "vote_distribution": {
+            "positive": 0,
+            "negative": 0,
+            "neutral": 1.0
+          }
+        },
+        "id": 2
+      },
+      {
+        "text": "We strongly oppose this regulation as it will burden small businesses.",
+        "length": 70,
+        "vader": {
+          "positive": 0.15,
+          "negative": 0.207,
+          "neutral": 0.643,
+          "compound": -0.2023
+        },
+        "textblob": {
+          "polarity": 0.09166666666666667,
+          "subjectivity": 0.5666666666666667,
+          "sentiment": "neutral",
+          "confidence": 0.09166666666666667
+        },
+        "ensemble": {
+          "sentiment": "negative",
+          "confidence": 0.688,
+          "vote_distribution": {
+            "positive": 0,
+            "negative": 0.688,
+            "neutral": 0.312
+          }
+        },
+        "id": 3
+      },
+      {
+        "text": "I appreciate the effort to modernize these outdated procedures.",
+        "length": 63,
+        "vader": {
+          "positive": 0.252,
+          "negative": 0.0,
+          "neutral": 0.748,
+          "compound": 0.4019
+        },
+        "textblob": {
+          "polarity": -0.4000000000000001,
+          "subjectivity": 0.6333333333333334,
+          "sentiment": "negative",
+          "confidence": 0.4000000000000001
+        },
+        "ensemble": {
+          "sentiment": "positive",
+          "confidence": 0.501,
+          "vote_distribution": {
+            "positive": 0.501,
+            "negative": 0.499,
+            "neutral": 0
+          }
+        },
+        "id": 4
+      }
+    ],
+    "overall_statistics": {
+      "total_comments": 5,
+      "average_length": 65.2,
+      "sentiment_distribution": {
+        "vader": {
+          "negative": {
+            "count": 2,
+            "percentage": 40.0
+          },
+          "neutral": {
+            "count": 1,
+            "percentage": 20.0
+          },
+          "positive": {
+            "count": 2,
+            "percentage": 40.0
+          }
+        },
+        "textblob": {
+          "negative": {
+            "count": 2,
+            "percentage": 40.0
+          },
+          "neutral": {
+            "count": 2,
+            "percentage": 40.0
+          },
+          "positive": {
+            "count": 1,
+            "percentage": 20.0
+          }
+        },
+        "ensemble": {
+          "negative": {
+            "count": 2,
+            "percentage": 40.0
+          },
+          "neutral": {
+            "count": 1,
+            "percentage": 20.0
+          },
+          "positive": {
+            "count": 2,
+            "percentage": 40.0
+          }
+        }
+      }
+    }
+  },
+  "summarization": {
+    "individual_summaries": [
+      {
+        "original_length": 70,
+        "extractive_summary": "This proposal is excellent and will benefit everyone in the community.",
+        "abstractive_summary": "This proposal is excellent and will benefit everyone in the community.",
+        "key_sentences": [
+          "This proposal is excellent and will benefit everyone in the community."
+        ],
+        "compression_ratio": 1.0,
+        "id": 0,
+        "original_text": "This proposal is excellent and will benefit everyone in the community."
+      },
+      {
+        "original_length": 67,
+        "extractive_summary": "I have serious concerns about the implementation cost and timeline.",
+        "abstractive_summary": "I have serious concerns about the implementation cost and timeline.",
+        "key_sentences": [
+          "I have serious concerns about the implementation cost and timeline."
+        ],
+        "compression_ratio": 1.0,
+        "id": 1,
+        "original_text": "I have serious concerns about the implementation cost and timeline."
+      },
+      {
+        "original_length": 56,
+        "extractive_summary": "The approach seems reasonable and well-balanced overall.",
+        "abstractive_summary": "The approach seems reasonable and well-balanced overall.",
+        "key_sentences": [
+          "The approach seems reasonable and well-balanced overall."
+        ],
+        "compression_ratio": 1.0,
+        "id": 2,
+        "original_text": "The approach seems reasonable and well-balanced overall."
+      },
+      {
+        "original_length": 70,
+        "extractive_summary": "We strongly oppose this regulation as it will burden small businesses.",
+        "abstractive_summary": "We strongly oppose this regulation as it will burden small businesses.",
+        "key_sentences": [
+          "We strongly oppose this regulation as it will burden small businesses."
+        ],
+        "compression_ratio": 1.0,
+        "id": 3,
+        "original_text": "We strongly oppose this regulation as it will burden small businesses."
+      },
+      {
+        "original_length": 63,
+        "extractive_summary": "I appreciate the effort to modernize these outdated procedures.",
+        "abstractive_summary": "I appreciate the effort to modernize these outdated procedures.",
+        "key_sentences": [
+          "I appreciate the effort to modernize these outdated procedures."
+        ],
+        "compression_ratio": 1.0,
+        "id": 4,
+        "original_text": "I appreciate the effort to modernize these outdated procedures."
+      }
+    ],
+    "overall_summary": {
+      "overall_summary": "This proposal is excellent and will benefit everyone in the community. I have serious concerns about the implementation cost and timeline. The approach seems reasonable and well-balanced overall. We strongly oppose this regulation as it will burden small businesses. I appreciate the effort to modernize these outdated procedures.",
+      "key_themes": [
+        {
+          "theme": "proposal",
+          "frequency": 1
+        },
+        {
+          "theme": "excellent",
+          "frequency": 1
+        },
+        {
+          "theme": "benefit",
+          "frequency": 1
+        },
+        {
+          "theme": "everyone",
+          "frequency": 1
+        },
+        {
+          "theme": "community",
+          "frequency": 1
+        },
+        {
+          "theme": "serious",
+          "frequency": 1
+        },
+        {
+          "theme": "concerns",
+          "frequency": 1
+        },
+        {
+          "theme": "implementation",
+          "frequency": 1
+        },
+        {
+          "theme": "cost",
+          "frequency": 1
+        },
+        {
+          "theme": "timeline",
+          "frequency": 1
+        }
+      ],
+      "most_common_concerns": [
+        "This proposal is excellent and will benefit everyone in the community.",
+        "I have serious concerns about the implementation cost and timeline.",
+        "The approach seems reasonable and well-balanced overall.",
+        "We strongly oppose this regulation as it will burden small businesses.",
+        "I appreciate the effort to modernize these outdated procedures."
+      ],
+      "statistics": {
+        "total_comments": 5,
+        "total_characters": 330,
+        "average_comment_length": 65.2,
+        "summary_compression_ratio": 1.0
+      }
+    }
+  },
+  "insights_and_recommendations": {
+    "key_findings": [
+      "Overall sentiment is predominantly negative (40.0% of comments)"
+    ],
+    "sentiment_insights": [],
+    "content_insights": [
+      "Top discussion themes: proposal, excellent, benefit, everyone, community",
+      "Comments are brief (avg. 65 characters), suggesting quick feedback"
+    ],
+    "recommendations": [
+      "Low comment volume - consider extending consultation period or broader outreach",
+      "Use the generated summaries to identify common themes and concerns",
+      "Review individual high-impact comments identified through sentiment analysis",
+      "Consider the word cloud visualizations to understand stakeholder priorities"
+    ]
+  }
+}

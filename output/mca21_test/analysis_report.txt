@@ -1,0 +1,31 @@
+============================================================
+eConsultation Analysis Report Summary
+============================================================
+
+Total Comments Analyzed: 30
+Analysis Date: 2025-10-06T15:01:10.975303
+Source File: examples/sample_consultation_comments.csv
+
+SENTIMENT ANALYSIS SUMMARY
+------------------------------
+Negative: 7 comments (23.33%)
+Neutral: 1 comments (3.33%)
+Positive: 22 comments (73.33%)
+
+KEY FINDINGS
+---------------
+• Overall sentiment is predominantly positive (73.33% of comments)
+
+RECOMMENDATIONS
+------------------
+• Focus attention on issues in the 'financial' category
+• Low comment volume - consider extending consultation period or broader outreach
+• Use the generated summaries to identify common themes and concerns
+• Review individual high-impact comments identified through sentiment analysis
+• Consider the word cloud visualizations to understand stakeholder priorities
+
+OVERALL SUMMARY
+-----------------
+I strongly support this amendment as it provides much-needed clarity on data protection requirements. Such major regulatory changes require extensive industry input and at least 6 months for proper consultation. The new reporting requirements are overly complex and will create significant administrative burden. However, the cybersecurity requirements need to be more specific and aligned with international standards. Existing contracts signed before the effective date should be fully exempt from new requirements.
+
+============================================================

@@ -1,0 +1,30 @@
+============================================================
+eConsultation Analysis Report Summary
+============================================================
+
+Total Comments Analyzed: 12
+Analysis Date: 2025-10-07T01:05:32.639474
+Source File: temp/product_reviews.csv
+
+SENTIMENT ANALYSIS SUMMARY
+------------------------------
+Negative: 3 comments (25.0%)
+Neutral: 1 comments (8.33%)
+Positive: 8 comments (66.67%)
+
+KEY FINDINGS
+---------------
+• Overall sentiment is predominantly positive (66.67% of comments)
+
+RECOMMENDATIONS
+------------------
+• Low comment volume - consider extending consultation period or broader outreach
+• Use the generated summaries to identify common themes and concerns
+• Review individual high-impact comments identified through sentiment analysis
+• Consider the word cloud visualizations to understand stakeholder priorities
+
+OVERALL SUMMARY
+-----------------
+Absolutely love this product! Best purchase Ive made all year Delivery was slow but the product quality is amazing Not worth the money. Poor quality and overpriced Great customer service and fast shipping The product broke after just one week of use Decent product but could be improved Outstanding quality and excellent value for money Packaging was damaged but product was fine Would definitely recommend this to friends Instructions were unclear and confusing Perfect for my needs and works as expected Customer support was very helpful and responsive
+
+============================================================

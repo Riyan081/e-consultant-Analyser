@@ -1,0 +1,11 @@
+id,text_preview,length,sentiment,confidence,vader_compound,textblob_polarity
+0,I think this is a great idea and will help everyone in the community,68,positive,1.0,0.7783,0.8
+1,I'm not sure about the cost implications of this proposal,57,negative,1.0,-0.2411,-0.25
+2,The timeline seems reasonable but could use some adjustments,60,positive,0.667,0.0,0.2
+3,Excellent work! This addresses all our main concerns,52,positive,1.0,0.6114,0.5833333333333334
+4,I have serious reservations about the implementation plan,57,negative,1.0,-0.0772,-0.3333333333333333
+5,This is exactly what we needed to solve the problem,51,positive,0.525,-0.2263,0.25
+6,The technical requirements are too complex for small businesses,63,negative,0.647,0.0,-0.18333333333333335
+7,I appreciate the effort put into this consultation process,58,positive,0.801,0.4019,0.0
+8,More time is needed to properly evaluate the impacts,52,positive,0.714,0.0,0.25
+9,Overall supportive but would like some minor modifications,58,positive,1.0,0.5927,0.15
